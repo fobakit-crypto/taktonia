@@ -1,0 +1,6 @@
+target/
+dist/
+# 150 MB, too big for a repository. It is attached to each release.
+bank/
+Thumbs.db
+desktop.ini

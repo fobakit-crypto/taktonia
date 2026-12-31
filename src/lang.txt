@@ -1,0 +1,1276 @@
+en English | ru Русский | de Deutsch | es Español
+// Units
+kHz | кГц | kHz | kHz
+Hz | Гц | Hz | Hz
+ms | мс | ms | ms
+s | с | s | s
+st | пт | HT | st
+dB | дБ | dB | dB
+// Notes and scales
+C | До | C | Do
+C# | До# | Cis | Do#
+D | Ре | D | Re
+D# | Ре# | Dis | Re#
+E | Ми | E | Mi
+F | Фа | F | Fa
+F# | Фа# | Fis | Fa#
+G | Соль | G | Sol
+G# | Соль# | Gis | Sol#
+A | Ля | A | La
+A# | Ля# | Ais | La#
+B | Си | H | Si
+minor | минор | Moll | menor
+major | мажор | Dur | mayor
+minor pentatonic | минорная пентатоника | Moll-Pentatonik | pentatónica menor
+major pentatonic | мажорная пентатоника | Dur-Pentatonik | pentatónica mayor
+harmonic minor | гармонический минор | harmonisches Moll | menor armónica
+dorian | дорийский | dorisch | dórico
+phrygian | фригийский | phrygisch | frigio
+blues | блюз | Blues | blues
+chromatic | все ноты | chromatisch | cromática
+sad, serious | грустно, серьёзно | traurig, ernst | triste, seria
+bright, joyful | светло, радостно | hell, fröhlich | luminosa, alegre
+simple and safe | просто и надёжно | einfach und sicher | sencilla y segura
+light, folk | лёгкое, народное | leicht, Folk | ligera, folk
+eastern, dramatic | восток, драма | orientalisch, dramatisch | oriental, dramática
+jazz, lo-fi | джаз, лоу-фай | Jazz, Lo-Fi | jazz, lo-fi
+dark, trap | тёмное, трэп | dunkel, Trap | oscura, trap
+blues and rock | блюз и рок | Blues und Rock | blues y rock
+all twelve notes | все двенадцать нот | alle zwölf Töne | las doce notas
+// Drums
+Kick | Бочка | Kick | Bombo
+Snare | Малый | Snare | Caja
+Clap | Хлопок | Clap | Palmas
+Hi-hat | Хай-хэт | Hi-Hat | Charles
+Open hat | Открытый хэт | Offene Hi-Hat | Charles abierto
+Tom | Том | Tom | Tom
+Conga | Конга | Conga | Conga
+Rimshot | Римшот | Rimshot | Rimshot
+Shaker | Шейкер | Shaker | Shaker
+Cowbell | Ковбелл | Cowbell | Cencerro
+Crash | Крэш | Crash | Crash
+Ride | Райд | Ride | Ride
+// Choices
+Saw | Пила | Sägezahn | Sierra
+Square | Квадрат | Rechteck | Cuadrada
+Triangle | Треугольник | Dreieck | Triángulo
+Sine | Синус | Sinus | Seno
+Off | Выкл | Aus | No
+On | Вкл | An | Sí
+One shot | До конца | One-Shot | Entero
+Hold | Пока держу | Halten | Mantener
+Loop | По кругу | Schleife | Bucle
+Tube | Лампа | Röhre | Válvula
+Hard clip | Жёсткий | Hart | Duro
+Fold | Складка | Falten | Pliegue
+Low pass | Низкие | Tiefpass | Paso bajo
+High pass | Высокие | Hochpass | Paso alto
+Band pass | Полоса | Bandpass | Paso banda
+1/4 dotted | 1/4 с точкой | 1/4 punktiert | 1/4 con puntillo
+1/8 dotted | 1/8 с точкой | 1/8 punktiert | 1/8 con puntillo
+1/8 triplet | 1/8 триоль | 1/8 Triole | 1/8 tresillo
+1/16 triplet | 1/16 триоль | 1/16 Triole | 1/16 tresillo
+// Control groups
+Source | Источник | Quelle | Fuente
+Filter | Фильтр | Filter | Filtro
+Envelope | Огибающая | Hüllkurve | Envolvente
+Motion and output | Движение и выход | Bewegung und Ausgang | Movimiento y salida
+Drawbars | Регистры | Zugriegel | Registros
+// Controls
+Type | Вид | Typ | Tipo
+Pitch | Высота | Tonhöhe | Tono
+Length | Длина | Länge | Duración
+Tone | Тон | Klang | Timbre
+Punch | Удар | Druck | Pegada
+Wave | Волна | Welle | Onda
+Wave 2 | Волна 2 | Welle 2 | Onda 2
+Pitch 2 | Высота 2 | Tonhöhe 2 | Tono 2
+Unison | Голоса | Unison | Unísono
+Detune | Расстройка | Verstimmung | Desafinar
+Sub | Низ | Sub | Sub
+Noise | Шум | Rauschen | Ruido
+Cutoff | Срез | Cutoff | Corte
+Resonance | Резонанс | Resonanz | Resonancia
+Env amount | Огибающая | Hüllkurve | Envolvente
+Env decay | Спад среза | Hüllk.-Decay | Caída env.
+Attack | Атака | Attack | Ataque
+Decay | Спад | Decay | Caída
+Sustain | Удержание | Sustain | Sostenido
+Release | Затухание | Release | Relajación
+LFO rate | Частота LFO | LFO-Tempo | Vel. LFO
+Vibrato | Вибрато | Vibrato | Vibrato
+Sweep | Качание | Sweep | Barrido
+Level | Уровень | Pegel | Nivel
+Ratio | Отношение | Ratio | Ratio
+Depth | Глубина | Tiefe | Profundidad
+Depth decay | Спад глубины | Tiefen-Decay | Caída prof.
+Feedback | Обратная связь | Feedback | Realimentación
+Tine | Молоточек | Anschlag | Martillo
+Auto pan | Автопан | Auto-Pan | Autopan
+Hammer | Молоточек | Hammer | Martillo
+Position | Место щипка | Position | Posición
+Body | Корпус | Korpus | Cuerpo
+Drive | Перегруз | Drive | Drive
+Glide | Скольжение | Glide | Glide
+16′ | 16′ | 16′ | 16′
+5⅓′ | 5⅓′ | 5⅓′ | 5⅓′
+8′ | 8′ | 8′ | 8′
+4′ | 4′ | 4′ | 4′
+2′ | 2′ | 2′ | 2′
+Key click | Щелчок | Klick | Clic
+Rotary | Вращение | Rotor | Rotación
+Rate | Скорость | Tempo | Velocidad
+Vowel | Гласная | Vokal | Vocal
+Breath | Дыхание | Atem | Aire
+Voices | Голоса | Stimmen | Voces
+Mode | Режим | Modus | Modo
+Root note | Главная нота | Grundton | Nota base
+Fine tune | Подстройка | Feinstimmung | Ajuste fino
+Start | Начало | Start | Inicio
+End | Конец | Ende | Final
+Reverse | Реверс | Rückwärts | Al revés
+Low cut | Срез низа | Low Cut | Corte bajo
+Low | Низ | Tiefen | Graves
+Mid | Середина | Mitten | Medios
+Mid freq | Частота сер. | Mittenfreq. | Frec. medios
+High | Верх | Höhen | Agudos
+Threshold | Порог | Schwelle | Umbral
+Gain | Усиление | Gain | Ganancia
+Amount | Сила | Stärke | Cantidad
+Mix | Смесь | Mix | Mezcla
+Time | Время | Zeit | Tiempo
+Repeats | Повторы | Echos | Repeticiones
+Ping-pong | Пинг-понг | Ping-Pong | Ping-pong
+Size | Размер | Größe | Tamaño
+Damping | Смягчение | Dämpfung | Absorción
+Pre-delay | Задержка | Pre-Delay | Pre-delay
+Bits | Биты | Bits | Bits
+Sample rate | Дискретизация | Abtastrate | Muestreo
+Tape wobble | Плёнка | Bandeiern | Cinta
+Crackle | Треск | Knistern | Crepitar
+Curve | Кривая | Kurve | Curva
+Width | Ширина | Breite | Anchura
+Mono below | Моно ниже | Mono unter | Mono bajo
+Speed | Скорость | Tempo | Velocidad
+Transpose | Сдвиг | Transponieren | Transponer
+// Hints for controls
+Which drum plays | Какой барабан звучит | Welche Trommel spielt | Qué tambor suena
+Moves the drum higher or lower | Делает удар выше или ниже | Macht die Trommel höher oder tiefer | Hace el golpe más agudo o más grave
+From a short click to a long tail | От короткого щелчка до долгого хвоста | Vom kurzen Klick bis zum langen Ausklang | De un clic corto a una cola larga
+From dull to bright | От глухого к звонкому | Von dumpf bis hell | De apagado a brillante
+Makes the hit thicker and louder | Делает удар плотнее и громче | Macht den Schlag dichter und lauter | Hace el golpe más denso y fuerte
+Basic character: a saw is bright, a sine is soft | Основной характер: пила яркая, синус мягкий | Grundcharakter: Sägezahn ist hell, Sinus weich | Carácter básico: la sierra brilla, el seno es suave
+A second wave on top of the first | Вторая волна поверх первой | Eine zweite Welle über der ersten | Una segunda onda sobre la primera
+Shifts the second wave in semitones, 12 is one octave | Сдвигает вторую волну в полутонах, 12 это октава | Verschiebt die zweite Welle in Halbtönen, 12 ist eine Oktave | Mueve la segunda onda en semitonos, 12 es una octava
+How many copies play at once, more sounds wider | Сколько копий звучит сразу, больше значит шире | Wie viele Kopien zugleich klingen, mehr klingt breiter | Cuántas copias suenan a la vez, más suena más ancho
+How far the copies drift apart in pitch | Насколько копии расходятся по высоте | Wie weit die Kopien in der Tonhöhe auseinanderliegen | Cuánto se separan las copias en tono
+Adds a bass wave one octave below | Добавляет бас на октаву ниже | Fügt eine Basswelle eine Oktave tiefer hinzu | Añade una onda grave una octava más abajo
+Mixes in a hiss, close to wind | Подмешивает шипение, похожее на ветер | Mischt ein Rauschen wie Wind dazu | Añade un siseo parecido al viento
+The main control: left is dark, right is bright | Главная ручка: влево глухо, вправо ярко | Der wichtigste Regler: links dunkel, rechts hell | El control principal: izquierda oscuro, derecha brillante
+Emphasises the cutoff point, high values sound acid | Подчёркивает точку среза, на больших значениях звук кислотный | Betont die Filterkante, hohe Werte klingen nach Acid | Realza el punto de corte, los valores altos suenan ácidos
+Each note starts bright and then darkens | Каждая нота начинается ярко и темнеет | Jede Note beginnt hell und wird dunkler | Cada nota empieza brillante y se oscurece
+How fast the note darkens | Как быстро нота темнеет | Wie schnell die Note dunkler wird | Con qué rapidez se oscurece la nota
+How smoothly the note fades in | Как плавно нота появляется | Wie sanft die Note einsetzt | Con qué suavidad entra la nota
+How fast the sound drops after the start | Как быстро звук падает после начала | Wie schnell der Klang nach dem Start abfällt | Con qué rapidez cae el sonido tras el inicio
+Level while the key is held | Уровень, пока клавиша нажата | Pegel, solange die Taste gehalten wird | Nivel mientras se mantiene la tecla
+How long it rings after the key is released | Сколько звучит после отпускания клавиши | Wie lange es nach dem Loslassen nachklingt | Cuánto suena al soltar la tecla
+Speed of the vibrato and the filter sweep | Скорость вибрато и качания фильтра | Tempo von Vibrato und Filterbewegung | Velocidad del vibrato y del barrido del filtro
+Pitch wavers, like a singer | Высота дрожит, как у певца | Die Tonhöhe schwingt wie bei einer Stimme | El tono oscila, como en una voz
+The filter opens and closes on its own | Фильтр сам открывается и закрывается | Der Filter öffnet und schließt sich von selbst | El filtro se abre y se cierra solo
+Output level of the instrument | Общий уровень инструмента | Ausgangspegel des Instruments | Nivel de salida del instrumento
+Whole numbers sound clean, fractions sound metallic | Целые числа звучат чисто, дробные дают металл | Ganze Zahlen klingen klar, Brüche metallisch | Los enteros suenan limpios, las fracciones metálicas
+How complex and metallic the sound is | Насколько звук сложный и металлический | Wie komplex und metallisch der Klang ist | Lo complejo y metálico que es el sonido
+How fast the metallic part fades | Как быстро уходит металлический призвук | Wie schnell der metallische Anteil verklingt | Con qué rapidez se va la parte metálica
+Adds roughness | Добавляет грубость | Macht den Klang rauer | Añade aspereza
+A bright strike at the start of the note | Звонкий удар в начале ноты | Ein heller Anschlag am Anfang der Note | Un golpe brillante al inicio de la nota
+The sound moves between left and right | Звук движется слева направо и обратно | Der Klang wandert zwischen links und rechts | El sonido se mueve entre izquierda y derecha
+How clearly the key strike is heard | Насколько слышен стук клавиши | Wie deutlich der Tastenanschlag zu hören ist | Cuánto se oye el golpe de la tecla
+An old, slightly out of tune piano, suits lo-fi | Старое, чуть расстроенное пианино, хорошо для лоу-фая | Ein altes, leicht verstimmtes Klavier, passt zu Lo-Fi | Un piano viejo algo desafinado, ideal para lo-fi
+How long the strings ring | Как долго звучат струны | Wie lange die Saiten klingen | Cuánto resuenan las cuerdas
+From nylon to steel | От нейлона к металлу | Von Nylon bis Stahl | De nailon a acero
+Where the string is plucked: thin at the edge, round in the middle | Где щипают струну: у края звук тонкий, у середины круглый | Wo die Saite gezupft wird: am Rand dünn, in der Mitte rund | Dónde se pulsa la cuerda: fina en el borde, redonda en el centro
+Warm resonance of the wooden body | Тёплый отзвук деревянного корпуса | Warme Resonanz des Holzkorpus | Resonancia cálida del cuerpo de madera
+A hit at the start of each note | Удар в начале каждой ноты | Ein Schlag am Anfang jeder Note | Un golpe al inicio de cada nota
+Makes the bass audible on small speakers | Делает бас слышным на маленьких колонках | Macht den Bass auf kleinen Lautsprechern hörbar | Hace audible el bajo en altavoces pequeños
+Touching notes slide from one to the next | Соприкасающиеся ноты плавно переходят друг в друга | Aneinanderliegende Noten gleiten ineinander | Las notas contiguas se deslizan de una a otra
+How long the bass rings | Как долго звучит бас | Wie lange der Bass klingt | Cuánto resuena el bajo
+One octave below the note | На октаву ниже ноты | Eine Oktave unter der Note | Una octava por debajo de la nota
+A fifth, adds thickness | Квинта, добавляет густоты | Eine Quinte, macht den Klang voller | Una quinta, da cuerpo
+The note itself | Сама нота | Die Note selbst | La propia nota
+One octave above the note | На октаву выше ноты | Eine Oktave über der Note | Una octava por encima de la nota
+The bright upper pipes | Яркие верхние трубы | Die hellen oberen Pfeifen | Los tubos agudos y brillantes
+A click at the start, as on old organs | Щелчок в начале, как у старых органов | Ein Klick am Anfang, wie bei alten Orgeln | Un clic al inicio, como en los órganos antiguos
+The sound spins, as from a rotating speaker | Звук кружится, как у вращающейся колонки | Der Klang kreist wie aus einem rotierenden Lautsprecher | El sonido gira, como en un altavoz rotatorio
+Speed of the movement | Скорость движения | Tempo der Bewegung | Velocidad del movimiento
+Moves smoothly between ah, eh, ee, oh and oo | Плавно меняет звук: а, э, и, о, у | Wechselt fließend zwischen a, e, i, o und u | Pasa suavemente entre a, e, i, o y u
+How much breath is heard | Насколько слышно дыхание | Wie viel Atem zu hören ist | Cuánto aire se oye
+From one singer to a full choir | От одного певца до целого хора | Von einer Stimme bis zum ganzen Chor | De una voz a un coro completo
+Play the whole file, only while the note is held, or repeat | Играть файл целиком, пока держится нота или по кругу | Ganze Datei spielen, nur solange die Note gehalten wird, oder wiederholen | Tocar todo el archivo, solo mientras dura la nota, o repetir
+The note at which the file plays unchanged, 60 is C4 | Нота, на которой файл звучит без изменений, 60 это До4 | Die Note, bei der die Datei unverändert klingt, 60 ist C4 | La nota en la que el archivo suena sin cambios, 60 es Do4
+Exact pitch in semitones | Точная высота в полутонах | Genaue Tonhöhe in Halbtönen | Tono exacto en semitonos
+Where playback begins | Откуда начинать | Wo die Wiedergabe beginnt | Dónde empieza la reproducción
+Where playback stops | Где остановиться | Wo die Wiedergabe endet | Dónde termina la reproducción
+Plays the file backwards | Играет файл задом наперёд | Spielt die Datei rückwärts | Reproduce el archivo al revés
+Removes rumble. About 100 Hz suits everything except bass and kick | Убирает гул. Около 100 Гц подходит всему, кроме баса и бочки | Entfernt Rumpeln. Etwa 100 Hz passen überall außer bei Bass und Kick | Quita el retumbe. Unos 100 Hz sirven para todo menos bajo y bombo
+Level of the bass range | Уровень низких частот | Pegel der Tiefen | Nivel de los graves
+Level of the middle range, where the voice sits | Уровень средних частот, где находится голос | Pegel der Mitten, wo die Stimme liegt | Nivel de los medios, donde está la voz
+Which middle frequency to change | Какую среднюю частоту менять | Welche Mittenfrequenz geändert wird | Qué frecuencia media se cambia
+Level of the high range: cymbals and air | Уровень высоких: тарелки и воздух | Pegel der Höhen: Becken und Luft | Nivel de los agudos: platos y aire
+Sound above this level is turned down | Звук громче этого уровня прижимается | Lauteres als dieser Pegel wird abgesenkt | Lo que supera este nivel se atenúa
+How strongly it is turned down | Насколько сильно прижимать | Wie stark abgesenkt wird | Con qué fuerza se atenúa
+Short reacts at once, long lets the hit through | Короткая прижимает сразу, долгая пропускает удар | Kurz greift sofort, lang lässt den Schlag durch | Corto actúa al instante, largo deja pasar el golpe
+How fast the level comes back | Как быстро уровень возвращается | Wie schnell der Pegel zurückkommt | Con qué rapidez vuelve el nivel
+Raises the level after compression | Поднимает уровень после сжатия | Hebt den Pegel nach der Kompression an | Sube el nivel tras la compresión
+Character of the distortion | Характер искажения | Charakter der Verzerrung | Carácter de la distorsión
+How strong the distortion is | Насколько сильно искажение | Wie stark die Verzerrung ist | Intensidad de la distorsión
+Removes harsh highs | Убирает резкий верх | Nimmt scharfe Höhen weg | Quita los agudos ásperos
+How much of the effect is added | Сколько эффекта подмешать | Wie viel Effekt beigemischt wird | Cuánto efecto se añade
+Low pass removes highs, high pass removes lows, band pass sounds like a phone | Низкие убирает верх, высокие убирает низ, полоса звучит как телефон | Tiefpass nimmt Höhen, Hochpass nimmt Tiefen, Bandpass klingt wie Telefon | Paso bajo quita agudos, paso alto quita graves, paso banda suena a teléfono
+Sweep it during playback to build tension | Крути во время игры, чтобы нарастало напряжение | Beim Abspielen drehen, um Spannung aufzubauen | Muévelo durante la reproducción para crear tensión
+Range of the movement | Размах движения | Umfang der Bewegung | Amplitud del movimiento
+Makes the effect sharper | Делает эффект острее | Macht den Effekt schärfer | Hace el efecto más marcado
+Gap between repeats, always in time with the track | Время между повторами, всегда в темпе трека | Abstand der Echos, immer im Takt des Tracks | Tiempo entre repeticiones, siempre a tempo
+How many times it repeats | Сколько раз повторится | Wie oft es sich wiederholt | Cuántas veces se repite
+Each repeat gets darker | Каждый повтор глуше предыдущего | Jedes Echo wird dunkler | Cada repetición es más oscura
+Repeats jump between left and right | Повторы прыгают слева направо | Echos springen zwischen links und rechts | Las repeticiones saltan entre izquierda y derecha
+From a small room to a cathedral | От маленькой комнаты до собора | Vom kleinen Raum bis zur Kathedrale | De una sala pequeña a una catedral
+How long the reflections last | Как долго звучит отражение | Wie lange der Hall dauert | Cuánto duran las reflexiones
+How soft the walls are | Насколько мягкие стены | Wie weich die Wände sind | Lo blandas que son las paredes
+A short gap before the reflections keeps the sound clear | Короткая пауза перед отражением, звук остаётся чётким | Eine kurze Pause vor dem Hall hält den Klang klar | Una pausa breve antes de las reflexiones mantiene el sonido claro
+Lower is rougher, like an old game console | Меньше значит грубее, как у старой приставки | Weniger klingt rauer, wie eine alte Spielkonsole | Menos es más áspero, como una consola antigua
+Lower sounds like an old phone | Меньше звучит как старый телефон | Weniger klingt wie ein altes Telefon | Menos suena a teléfono antiguo
+Pitch drifts, as on a worn cassette | Высота плывёт, как на старой кассете | Die Tonhöhe schwankt wie bei einer alten Kassette | El tono fluctúa, como en una cinta gastada
+Vinyl record crackle | Треск виниловой пластинки | Knistern einer Schallplatte | Crepitar de un vinilo
+How quickly the level returns | Как быстро возвращается уровень | Wie schnell der Pegel zurückkehrt | Con qué rapidez vuelve el nivel
+0 is mono, 1 is unchanged, 2 is very wide | 0 это моно, 1 без изменений, 2 очень широко | 0 ist mono, 1 unverändert, 2 sehr breit | 0 es mono, 1 sin cambios, 2 muy ancho
+Keeps the bass in the centre below this frequency | Ниже этой частоты бас остаётся в центре | Hält den Bass unter dieser Frequenz in der Mitte | Mantiene el bajo en el centro por debajo de esta frecuencia
+Short gives the robotic effect, long stays natural | Быстро даёт эффект робота, медленно звучит естественно | Kurz klingt nach Roboter, lang bleibt natürlich | Corto da el efecto robot, largo suena natural
+Moves the voice up or down | Поднимает или опускает голос | Verschiebt die Stimme nach oben oder unten | Sube o baja la voz
+// Instruments
+Drum | Барабан | Trommel | Batería
+Synth | Синтезатор | Synthesizer | Sintetizador
+FM keys | FM-клавиши | FM-Keys | Teclas FM
+Piano | Пианино | Klavier | Piano
+Plucked | Струнные | Zupfinstrument | Cuerda pulsada
+808 bass | Бас 808 | 808-Bass | Bajo 808
+Organ | Орган | Orgel | Órgano
+Choir | Хор | Chor | Coro
+Sampler | Сэмплер | Sampler | Sampler
+12 drums, cymbals and percussion | 12 барабанов, тарелки и перкуссия | 12 Trommeln, Becken und Percussion | 12 tambores, platos y percusión
+Leads, pads, plucks, basses and effects | Лиды, пэды, плаки, басы и эффекты | Leads, Pads, Plucks, Bässe und Effekte | Leads, pads, plucks, bajos y efectos
+Electric piano, bells, music box | Электропиано, колокольчики, музыкальная шкатулка | E-Piano, Glocken, Spieluhr | Piano eléctrico, campanas, caja de música
+Acoustic piano | Акустическое пианино | Akustisches Klavier | Piano acústico
+Guitar, harp, bass guitar | Гитара, арфа, бас-гитара | Gitarre, Harfe, Bassgitarre | Guitarra, arpa, bajo eléctrico
+Deep bass with glide | Глубокий бас со скольжением | Tiefer Bass mit Glide | Bajo profundo con glide
+Organ with a rotating speaker | Орган с вращающейся колонкой | Orgel mit rotierendem Lautsprecher | Órgano con altavoz rotatorio
+Singing voices: ah, eh, ee, oh, oo | Поющие голоса: а, э, и, о, у | Singende Stimmen: a, e, i, o, u | Voces cantadas: a, e, i, o, u
+Your own sound file or a microphone recording | Свой звуковой файл или запись с микрофона | Eigene Klangdatei oder Mikrofonaufnahme | Tu archivo de sonido o una grabación del micrófono
+// Presets
+Soft kick | Мягкая бочка | Weiche Kick | Bombo suave
+Tight kick | Плотная бочка | Knackige Kick | Bombo seco
+Long kick | Долгая бочка | Lange Kick | Bombo largo
+Dry snare | Сухой малый | Trockene Snare | Caja seca
+Bright lead | Яркий лид | Heller Lead | Lead brillante
+Soft lead | Мягкий лид | Weicher Lead | Lead suave
+Supersaw | Супер-пила | Supersaw | Supersaw
+Warm pad | Тёплый пэд | Warmes Pad | Pad cálido
+Frost pad | Морозный пэд | Frost-Pad | Pad helado
+Pluck | Плак | Pluck | Pluck
+Glass pluck | Стеклянный плак | Glas-Pluck | Pluck de cristal
+Acid | Кислота | Acid | Acid
+Saw bass | Бас-пила | Sägezahnbass | Bajo sierra
+Wobble bass | Воббл-бас | Wobble-Bass | Bajo wobble
+Chiptune | Чиптюн | Chiptune | Chiptune
+String ensemble | Струнный ансамбль | Streicher | Conjunto de cuerdas
+Brass | Духовые | Bläser | Metales
+Riser | Взлёт | Riser | Riser
+Electric piano | Электропиано | E-Piano | Piano eléctrico
+Bells | Колокольчики | Glocken | Campanas
+Music box | Шкатулка | Spieluhr | Caja de música
+Marimba | Маримба | Marimba | Marimba
+Metal | Металл | Metall | Metal
+Gritty bass | Хрустящий бас | Rauer Bass | Bajo áspero
+Concert grand | Рояль | Konzertflügel | Piano de cola
+Felt piano | Войлочное пианино | Filzklavier | Piano con fieltro
+Old upright | Старое пианино | Altes Klavier | Piano vertical viejo
+Sleepy piano | Сонное пианино | Verträumtes Klavier | Piano somnoliento
+Guitar | Гитара | Gitarre | Guitarra
+Steel strings | Стальные струны | Stahlsaiten | Cuerdas de acero
+Harp | Арфа | Harfe | Arpa
+Bass guitar | Бас-гитара | Bassgitarre | Bajo eléctrico
+Pizzicato | Пиццикато | Pizzicato | Pizzicato
+Deep sub | Глубокий саб | Tiefer Sub | Sub profundo
+Classic 808 | Классический 808 | Klassischer 808 | 808 clásico
+Hard 808 | Жёсткий 808 | Harter 808 | 808 duro
+Short bass | Короткий бас | Kurzer Bass | Bajo corto
+Jazz organ | Джазовый орган | Jazzorgel | Órgano de jazz
+Church organ | Церковный орган | Kirchenorgel | Órgano de iglesia
+House organ | Хаус-орган | House-Orgel | Órgano house
+Ah choir | Хор «а» | Chor auf A | Coro en A
+Soft ooh | Мягкое «у» | Weiches U | U suave
+Cathedral | Собор | Kathedrale | Catedral
+Solo voice | Сольный голос | Solostimme | Voz solista
+// Effects
+Equalizer | Эквалайзер | Equalizer | Ecualizador
+Compressor | Компрессор | Kompressor | Compresor
+Distortion | Дисторшн | Verzerrer | Distorsión
+Chorus | Хорус | Chorus | Chorus
+Phaser | Фэйзер | Phaser | Phaser
+Delay | Дилэй | Delay | Delay
+Reverb | Ревербератор | Hall | Reverb
+Lo-fi | Лоу-фай | Lo-Fi | Lo-fi
+Pump | Пампинг | Pumpen | Bombeo
+Stereo width | Ширина стерео | Stereobreite | Ancho estéreo
+Pitch correction | Коррекция высоты | Tonhöhenkorrektur | Corrección de tono
+More or less bass, middle and highs | Больше или меньше низа, середины и верха | Mehr oder weniger Tiefen, Mitten und Höhen | Más o menos graves, medios y agudos
+Evens out the level, makes the sound denser | Выравнивает громкость, звук плотнее | Gleicht den Pegel aus, macht den Klang dichter | Iguala el nivel y hace el sonido más denso
+Grit and warmth | Грубость и тепло | Schmutz und Wärme | Suciedad y calidez
+Darkens or thins the sound | Делает звук глуше или тоньше | Macht den Klang dunkler oder dünner | Oscurece o afina el sonido
+Makes the sound wider and softer | Делает звук шире и мягче | Macht den Klang breiter und weicher | Hace el sonido más ancho y suave
+A slow swirling movement | Медленное круговое движение | Eine langsam kreisende Bewegung | Un movimiento lento y circular
+Repeats in time with the track | Повторы в темпе трека | Echos im Takt des Tracks | Repeticiones al tempo de la pista
+Space, from a room to a cathedral | Пространство, от комнаты до собора | Raum, vom Zimmer bis zur Kathedrale | Espacio, de una sala a una catedral
+Cassette, vinyl and early digital sound | Кассета, винил и ранняя цифра | Kassette, Vinyl und früher Digitalklang | Casete, vinilo y sonido digital antiguo
+The level dips in time with the kick | Громкость ныряет в такт бочке | Der Pegel taucht im Takt der Kick ab | El nivel baja al ritmo del bombo
+Wider or narrower in headphones | Шире или уже в наушниках | Breiter oder schmaler im Kopfhörer | Más ancho o más estrecho en auriculares
+Pulls a voice to the notes of the key | Подтягивает голос к нотам лада | Zieht eine Stimme auf die Töne der Tonart | Lleva la voz a las notas de la tonalidad
+// Templates
+Trap | Трэп | Trap | Trap
+House | Хаус | House | House
+Night drive | Ночная дорога | Nachtfahrt | Ruta nocturna
+Drum and bass | Драм-н-бейс | Drum and Bass | Drum and bass
+Pop | Поп | Pop | Pop
+Slow beat, old piano, vinyl crackle | Медленный бит, старое пианино, треск винила | Langsamer Beat, altes Klavier, Vinylknistern | Ritmo lento, piano viejo, crepitar de vinilo
+Deep 808, fast hats, dark melody | Глубокий 808, быстрые хэты, тёмная мелодия | Tiefer 808, schnelle Hi-Hats, dunkle Melodie | 808 profundo, charles rápidos, melodía oscura
+Steady kick, pumping chords | Ровная бочка, пульсирующие аккорды | Gerade Kick, pumpende Akkorde | Bombo constante, acordes que bombean
+Eighties synths over a steady bass | Синтезаторы восьмидесятых и ровный бас | Achtziger-Synths über geradem Bass | Sintes de los ochenta sobre un bajo constante
+Fast broken beat, wide bass | Быстрый ломаный бит, широкий бас | Schneller Breakbeat, breiter Bass | Ritmo roto y rápido, bajo ancho
+Piano, guitar, a bright hook | Пианино, гитара, светлый припев | Klavier, Gitarre, heller Refrain | Piano, guitarra, estribillo luminoso
+// Tracks and patterns
+Bass | Бас | Bass | Bajo
+Lead | Лид | Lead | Lead
+Chords | Аккорды | Akkorde | Acordes
+Melody | Мелодия | Melodie | Melodía
+Beat | Бит | Beat | Ritmo
+Intro | Вступление | Intro | Intro
+Verse | Куплет | Strophe | Estrofa
+Hook | Припев | Refrain | Estribillo
+Untitled | Без названия | Unbenannt | Sin título
+From MIDI | Из MIDI | Aus MIDI | Desde MIDI
+Pattern {} | Паттерн {} | Pattern {} | Patrón {}
+Track {} | Дорожка {} | Spur {} | Pista {}
+Voice {} | Голос {} | Stimme {} | Voz {}
+Master | Мастер | Master | Máster
+// Tabs
+Piano roll | Пианоролл | Piano Roll | Piano roll
+Sound | Звук | Klang | Sonido
+Arrange | Аранжировка | Arrangement | Arreglo
+Mixer | Микшер | Mixer | Mezclador
+Step sequencer: place drum hits on the grid. F1 | Расставь удары по клеткам. F1 | Schläge im Raster setzen. F1 | Coloca golpes en la rejilla. F1
+Draw a melody, a bass line or chords. F2 | Нарисуй мелодию, бас или аккорды. F2 | Melodie, Bass oder Akkorde zeichnen. F2 | Dibuja una melodía, un bajo o acordes. F2
+Choose an instrument and shape it. F3 | Выбери инструмент и настрой его. F3 | Instrument wählen und formen. F3 | Elige un instrumento y dale forma. F3
+Build the whole track from patterns. F4 | Собери трек из паттернов. F4 | Den ganzen Track aus Patterns bauen. F4 | Construye la pista con patrones. F4
+Levels, panorama and effects. F5 | Уровни, панорама и эффекты. F5 | Pegel, Panorama und Effekte. F5 | Niveles, panorama y efectos. F5
+// Top bar
+File | Файл | Datei | Archivo
+New track, open, save, export to MP3, WAV and MIDI | Новый трек, открыть, сохранить, экспорт в MP3, WAV и MIDI | Neuer Track, öffnen, speichern, Export als MP3, WAV und MIDI | Pista nueva, abrir, guardar, exportar a MP3, WAV y MIDI
+Undo. Ctrl+Z | Отменить. Ctrl+Z | Rückgängig. Ctrl+Z | Deshacer. Ctrl+Z
+Redo. Ctrl+Y | Вернуть. Ctrl+Y | Wiederholen. Ctrl+Y | Rehacer. Ctrl+Y
+Stop and return to the start | Остановить и вернуться в начало | Stoppen und zum Anfang | Parar y volver al inicio
+Play or stop. Space | Играть или остановить. Пробел | Abspielen oder stoppen. Leertaste | Reproducir o parar. Espacio
+Records what you play into the selected instrument | Записывает твою игру в выбранный инструмент | Nimmt dein Spiel im gewählten Instrument auf | Graba lo que tocas en el instrumento elegido
+Pattern | Паттерн | Pattern | Patrón
+Song | Трек | Song | Canción
+Plays the open pattern in a loop | Играет открытый паттерн по кругу | Spielt das offene Pattern in Schleife | Reproduce el patrón abierto en bucle
+Plays the whole track from start to end | Играет весь трек от начала до конца | Spielt den ganzen Track von Anfang bis Ende | Reproduce toda la pista de principio a fin
+Bar | Такт | Takt | Compás
+Tempo | Темп | Tempo | Tempo
+Key | Лад | Tonart | Tonalidad
+Current bar, beat and time | Текущий такт, доля и время | Aktueller Takt, Schlag und Zeit | Compás, tiempo y hora actuales
+Speed in beats per minute. Drag sideways, or click and type a number | Темп в ударах в минуту. Тяни вбок или щёлкни и введи число | Tempo in Schlägen pro Minute. Seitlich ziehen oder klicken und Zahl eingeben | Velocidad en pulsos por minuto. Arrastra de lado o haz clic y escribe un número
+Key of the track: the set of notes that sound good together. Swing is here too | Лад трека: набор нот, которые звучат вместе. Свинг тоже здесь | Tonart des Tracks: Töne, die gut zusammenpassen. Swing ist auch hier | Tonalidad de la pista: notas que suenan bien juntas. Aquí también está el swing
+Tap | Тап | Tap | Tap
+Press in rhythm and the tempo follows | Нажимай в ритм, и темп подстроится | Im Rhythmus drücken, das Tempo folgt | Pulsa con ritmo y el tempo te sigue
+Metronome: clicks on every beat | Метроном: щелчок на каждую долю | Metronom: Klick auf jedem Schlag | Metrónomo: un clic en cada pulso
+First steps and keyboard shortcuts | Первые шаги и горячие клавиши | Erste Schritte und Tastenkürzel | Primeros pasos y atajos de teclado
+Language, theme and interface size | Язык, тема и размер интерфейса | Sprache, Thema und Größe | Idioma, tema y tamaño de la interfaz
+Loudness of the whole track. Peaks around 0 are fine, the red lamp means overload | Громкость всего трека. Около 0 хорошо, красная лампа означает перегруз | Lautheit des ganzen Tracks. Um 0 ist gut, die rote Lampe heißt Übersteuerung | Volumen de toda la pista. Cerca de 0 está bien, la luz roja indica saturación
+Master volume: {} dB. Drag up or down | Общая громкость: {} дБ. Тяни вверх или вниз | Gesamtlautstärke: {} dB. Nach oben oder unten ziehen | Volumen general: {} dB. Arrastra arriba o abajo
+Scale | Гамма | Tonleiter | Escala
+The main note of the track | Главная нота трека | Der Grundton des Tracks | La nota principal de la pista
+Swing: every second hit comes a little late | Свинг: каждый второй удар чуть опаздывает | Swing: jeder zweite Schlag kommt etwas später | Swing: uno de cada dos golpes llega un poco tarde
+// Settings
+Language | Язык | Sprache | Idioma
+Language of the interface | Язык интерфейса | Sprache der Oberfläche | Idioma de la interfaz
+Add a language | Добавить язык | Sprache hinzufügen | Añadir un idioma
+Theme | Тема | Thema | Tema
+Graphite | Графит | Graphit | Grafito
+Aluminium | Алюминий | Aluminium | Aluminio
+Dark console | Тёмный пульт | Dunkles Pult | Consola oscura
+Light console | Светлый пульт | Helles Pult | Consola clara
+Interface size | Размер интерфейса | Größe der Oberfläche | Tamaño de la interfaz
+Interface size: {}% | Размер интерфейса: {}% | Größe der Oberfläche: {}% | Tamaño de la interfaz: {}%
+Ctrl with + or - changes it in smaller steps | Ctrl с + или - меняет размер точнее | Strg mit + oder - ändert in kleineren Schritten | Ctrl con + o - lo cambia en pasos más finos
+// Patterns and tracks
+Patterns | Паттерны | Patterns | Patrones
+New pattern: another beat, a hook or an ending | Новый паттерн: другой бит, припев или концовка | Neues Pattern: anderer Beat, Refrain oder Schluss | Patrón nuevo: otro ritmo, un estribillo o un final
+Click opens the pattern, right click shows actions | Щелчок открывает паттерн, правая кнопка показывает действия | Klick öffnet das Pattern, Rechtsklick zeigt Aktionen | Clic abre el patrón, clic derecho muestra acciones
+Rename | Переименовать | Umbenennen | Renombrar
+Duplicate | Дублировать | Duplizieren | Duplicar
+Delete | Удалить | Löschen | Eliminar
+Edit sound | Настроить звук | Klang bearbeiten | Editar sonido
+Move up | Выше | Nach oben | Subir
+Move down | Ниже | Nach unten | Bajar
+Clear notes in this pattern | Очистить ноты в этом паттерне | Noten in diesem Pattern löschen | Borrar las notas de este patrón
+Delete track | Удалить дорожку | Spur löschen | Eliminar pista
+Add instrument | Добавить инструмент | Instrument hinzufügen | Añadir instrumento
+Adds a drum, a bass, keys, a guitar, a choir or your own sound | Добавляет барабан, бас, клавиши, гитару, хор или свой звук | Fügt Trommel, Bass, Tasten, Gitarre, Chor oder eigenen Klang hinzu | Añade batería, bajo, teclas, guitarra, coro o tu propio sonido
+Click selects the track and plays it, right click shows actions | Щелчок выбирает дорожку и играет её, правая кнопка показывает действия | Klick wählt die Spur und spielt sie an, Rechtsklick zeigt Aktionen | Clic elige la pista y la toca, clic derecho muestra acciones
+Mute: silences this track | Mute: выключает эту дорожку | Mute: schaltet diese Spur stumm | Mute: silencia esta pista
+Solo: only this track is heard | Solo: слышно только эту дорожку | Solo: nur diese Spur ist zu hören | Solo: solo se oye esta pista
+// Bottom bar
+Point at any control to see what it does | Наведи мышь на любой элемент, чтобы узнать, что он делает | Zeige auf ein Element, um zu sehen, was es tut | Señala un control para ver qué hace
+Try again | Повторить | Erneut versuchen | Reintentar
+CPU {}% | Процессор {}% | CPU {}% | CPU {}%
+// Beat tab
+Bars | Такты | Takte | Compases
+Pattern length in bars. When it grows, the notes repeat | Длина паттерна в тактах. При удлинении ноты повторяются | Länge des Patterns in Takten. Beim Verlängern werden die Noten wiederholt | Duración del patrón en compases. Al alargarlo, las notas se repiten
+Generate beat | Создать бит | Beat erzeugen | Generar ritmo
+Writes a random but rhythmic beat for every drum. Press again for another one | Пишет случайный, но ритмичный бит для всех барабанов. Нажми ещё раз для другого | Schreibt einen zufälligen, aber rhythmischen Beat für alle Trommeln. Erneut drücken für einen anderen | Escribe un ritmo aleatorio para toda la batería. Pulsa otra vez para otro
+Clear drums | Очистить барабаны | Trommeln leeren | Borrar batería
+Removes every hit in this pattern. Ctrl+Z brings them back | Убирает все удары в этом паттерне. Ctrl+Z вернёт их | Entfernt alle Schläge in diesem Pattern. Ctrl+Z holt sie zurück | Quita todos los golpes de este patrón. Ctrl+Z los recupera
+Click to draw notes | Щёлкни, чтобы нарисовать ноты | Klicken, um Noten zu zeichnen | Haz clic para dibujar notas
+No notes | Нет нот | Keine Noten | Sin notas
+Click adds a hit, right click removes it. Hold the button to draw a row | Щелчок ставит удар, правая кнопка убирает. Удерживай кнопку, чтобы провести ряд | Klick setzt einen Schlag, Rechtsklick entfernt ihn. Taste halten, um eine Reihe zu zeichnen | Clic añade un golpe, clic derecho lo quita. Mantén pulsado para dibujar una fila
+Velocity | Сила | Anschlag | Fuerza
+Drag a bar up or down. Uneven hits make a beat sound played by hand | Тяни столбик вверх или вниз. Неровные удары звучат живее | Balken nach oben oder unten ziehen. Ungleiche Schläge klingen wie gespielt | Arrastra una barra arriba o abajo. Los golpes desiguales suenan más humanos
+// Piano roll
+Add an instrument on the left first | Сначала добавь инструмент слева | Füge zuerst links ein Instrument hinzu | Añade primero un instrumento a la izquierda
+Snap {} | Сетка {} | Raster {} | Rejilla {}
+The step that notes snap to. Smaller steps give finer rhythm | Шаг, к которому прилипают ноты. Мельче шаг, тоньше ритм | Der Schritt, an dem Noten einrasten. Kleinere Schritte, feinerer Rhythmus | El paso al que se ajustan las notas. Pasos menores dan un ritmo más fino
+Note | Нота | Note | Nota
+Triad | Трезвучие | Dreiklang | Tríada
+7th | Септаккорд | Vierklang | Séptima
+One click places one note | Щелчок ставит одну ноту | Ein Klick setzt eine Note | Un clic coloca una nota
+One click places three notes that sound together | Щелчок ставит три ноты, которые звучат вместе | Ein Klick setzt drei Noten, die zusammenpassen | Un clic coloca tres notas que suenan juntas
+One click places four notes for a richer chord | Щелчок ставит четыре ноты, аккорд богаче | Ein Klick setzt vier Noten für einen volleren Akkord | Un clic coloca cuatro notas para un acorde más rico
+Lock to key | Держать лад | An Tonart binden | Fijar tonalidad
+When lit, notes snap to the key of the track, so nothing sounds off | Когда горит, ноты встают в лад трека, и фальши не будет | Leuchtet sie, rasten Noten in der Tonart ein und nichts klingt schief | Encendido, las notas se ajustan a la tonalidad y nada desafina
+Generate | Создать | Erzeugen | Generar
+Writes an idea in the key of the track. Press again for another one | Пишет идею в ладу трека. Нажми ещё раз для другой | Schreibt eine Idee in der Tonart des Tracks. Erneut drücken für eine andere | Escribe una idea en la tonalidad de la pista. Pulsa otra vez para otra
+Edit | Правка | Bearbeiten | Editar
+Quantize, move by an octave, clear | Выровнять, сдвинуть на октаву, очистить | Quantisieren, um eine Oktave verschieben, leeren | Cuantizar, mover una octava, borrar
+Quantize | Выровнять по сетке | Quantisieren | Cuantizar
+Move to key | Подтянуть к ладу | In die Tonart ziehen | Ajustar a la tonalidad
+Octave up | На октаву выше | Oktave höher | Octava arriba
+Octave down | На октаву ниже | Oktave tiefer | Octava abajo
+Show notes of other tracks | Показывать ноты других дорожек | Noten anderer Spuren zeigen | Mostrar notas de otras pistas
+Delete all notes | Удалить все ноты | Alle Noten löschen | Eliminar todas las notas
+The copy does not fit. Increase the pattern length above | Копия не помещается. Увеличь длину паттерна сверху | Die Kopie passt nicht. Verlängere oben das Pattern | La copia no cabe. Alarga el patrón arriba
+Click to place a note, drag right to make it longer | Щёлкни, чтобы поставить ноту, и тяни вправо, чтобы удлинить | Klicken setzt eine Note, nach rechts ziehen verlängert sie | Haz clic para poner una nota y arrastra a la derecha para alargarla
+Click adds a note, drag its edge to resize, right click deletes. Shift+drag selects, Ctrl+wheel zooms | Щелчок ставит ноту, край меняет длину, правая кнопка удаляет. Shift и рамка выделяют, Ctrl и колесо приближают | Klick setzt eine Note, Rand ändert die Länge, Rechtsklick löscht. Shift+Ziehen wählt aus, Strg+Rad zoomt | Clic añade una nota, el borde cambia la duración, clic derecho borra. Shift+arrastrar selecciona, Ctrl+rueda amplía
+Click adds a chord, right click deletes. Shift+drag selects several notes | Щелчок ставит аккорд, правая кнопка удаляет. Shift и рамка выделяют несколько нот | Klick setzt einen Akkord, Rechtsklick löscht. Shift+Ziehen wählt mehrere Noten aus | Clic añade un acorde, clic derecho borra. Shift+arrastrar selecciona varias notas
+// Sound tab
+Presets | Пресеты | Presets | Presets
+Loads this sound and plays it | Загружает этот звук и играет его | Lädt diesen Klang und spielt ihn an | Carga este sonido y lo toca
+Choose a file | Выбрать файл | Datei wählen | Elegir archivo
+No file chosen. You can also drop one onto the window | Файл не выбран. Его можно просто перетащить в окно | Keine Datei gewählt. Du kannst sie auch ins Fenster ziehen | Ningún archivo elegido. También puedes soltarlo en la ventana
+The amber lines mark the start and the end of the sound. Drag the nearest one | Янтарные линии отмечают начало и конец звука. Тяни ближайшую | Die bernsteinfarbenen Linien markieren Anfang und Ende. Ziehe die nächste | Las líneas ámbar marcan el inicio y el final. Arrastra la más cercana
+Play with the mouse or with the keys Z to M and Q to P. The keys [ and ] change the octave | Играй мышью или клавишами Z–M и Q–P. Клавиши [ и ] меняют октаву | Spiele mit der Maus oder den Tasten Z bis M und Q bis P. [ und ] wechseln die Oktave | Toca con el ratón o con las teclas Z a M y Q a P. Las teclas [ y ] cambian la octava
+{}. Drag up or down, double-click to reset | {}. Тяни вверх или вниз, двойной щелчок сбрасывает | {}. Nach oben oder unten ziehen, Doppelklick setzt zurück | {}. Arrastra arriba o abajo, doble clic restablece
+Automate | Автоматизация | Automatisieren | Automatizar
+Reset to default | Сбросить | Zurücksetzen | Restablecer
+// Arrange tab
+Auto arrange | Собрать трек | Auto-Arrangement | Autoarreglo
+Lays your patterns out as a song: intro, verse, hook, ending | Раскладывает паттерны как песню: вступление, куплет, припев, концовка | Ordnet deine Patterns als Song: Intro, Strophe, Refrain, Schluss | Ordena tus patrones como canción: intro, estrofa, estribillo, final
+Make a beat or a melody in at least one pattern first | Сначала сделай бит или мелодию хотя бы в одном паттерне | Mach zuerst in einem Pattern einen Beat oder eine Melodie | Primero crea un ritmo o una melodía en algún patrón
+New pattern | Новый паттерн | Neues Pattern | Patrón nuevo
+Adds one more pattern: a hook, a bridge or an ending | Добавляет ещё один паттерн: припев, проигрыш или концовку | Fügt ein weiteres Pattern hinzu: Refrain, Bridge oder Schluss | Añade otro patrón: un estribillo, un puente o un final
+Makes a volume or any other control move by itself during the track | Громкость или другая ручка движется сама по ходу трека | Lautstärke oder andere Regler bewegen sich im Track von selbst | Un volumen u otro control se mueve solo durante la pista
+Master volume | Общая громкость | Gesamtlautstärke | Volumen general
+Volume: {} | Громкость: {} | Lautstärke: {} | Volumen: {}
+For any other control, right-click it | Для любой другой ручки нажми на ней правую кнопку | Für andere Regler: Rechtsklick darauf | Para otro control, haz clic derecho sobre él
+Loop song | По кругу | Song-Schleife | Repetir canción
+Starts the track again when it ends | Начинает трек сначала, когда он закончится | Startet den Track am Ende neu | Vuelve a empezar la pista al terminar
+Record voice | Записать голос | Stimme aufnehmen | Grabar voz
+Stop recording | Остановить запись | Aufnahme stoppen | Parar grabación
+Records the microphone over the music. Wear headphones so the music stays out of the recording | Пишет микрофон поверх музыки. Надень наушники, чтобы музыка не попала в запись | Nimmt das Mikrofon über der Musik auf. Mit Kopfhörer bleibt die Musik aus der Aufnahme | Graba el micrófono sobre la música. Usa auriculares para que la música no entre en la grabación
+Zoom | Масштаб | Zoom | Zoom
+Zooms the timeline | Меняет масштаб линейки | Vergrößert die Zeitleiste | Amplía la línea de tiempo
+Track length {} | Длина трека {} | Länge {} | Duración {}
+Bars: {}, blocks: {} | Такты: {}, блоки: {} | Takte: {}, Blöcke: {} | Compases: {}, bloques: {}
+Click selects the pattern, right click shows actions | Щелчок выбирает паттерн, правая кнопка показывает действия | Klick wählt das Pattern, Rechtsklick zeigt Aktionen | Clic elige el patrón, clic derecho muestra acciones
+Mute: leaves this pattern out of the song | Mute: убирает этот паттерн из трека | Mute: lässt dieses Pattern im Song aus | Mute: deja este patrón fuera de la canción
+Opens this pattern in the beat editor | Открывает этот паттерн в редакторе бита | Öffnet dieses Pattern im Beat-Editor | Abre este patrón en el editor de ritmo
+Turns this automation on or off | Включает или выключает эту автоматизацию | Schaltet diese Automation ein oder aus | Activa o desactiva esta automatización
+Deletes the automation, the control returns to its own value | Удаляет автоматизацию, ручка вернётся к своему значению | Löscht die Automation, der Regler kehrt zu seinem Wert zurück | Elimina la automatización, el control recupera su valor
+Click a row to place its pattern, or press Auto arrange | Щёлкни по строке, чтобы поставить паттерн, или нажми «Собрать трек» | Klicke auf eine Zeile, um ihr Pattern zu setzen, oder drücke Auto-Arrangement | Haz clic en una fila para poner su patrón o pulsa Autoarreglo
+Click places a block, drag its right edge to extend it, right click deletes. Click the ruler to move playback | Щелчок ставит блок, правый край растягивает его, правая кнопка удаляет. Щелчок по линейке перематывает | Klick setzt einen Block, der rechte Rand verlängert ihn, Rechtsklick löscht. Klick ins Lineal springt dorthin | Clic coloca un bloque, el borde derecho lo alarga, clic derecho lo borra. Clic en la regla mueve la reproducción
+A line has appeared below the patterns. Click it to add points | Под паттернами появилась линия. Щёлкай по ней, чтобы ставить точки | Unter den Patterns ist eine Linie erschienen. Klicke darauf, um Punkte zu setzen | Ha aparecido una línea bajo los patrones. Haz clic en ella para añadir puntos
+{}: volume | {}: громкость | {}: Lautstärke | {}: volumen
+{}: pan | {}: панорама | {}: Panorama | {}: panorama
+// Mixer
+Auto mix | Свести | Auto-Mix | Automezcla
+Listens to every track and sets the levels so that all of them are heard | Слушает каждую дорожку и подбирает уровни, чтобы всё было слышно | Hört jede Spur und stellt die Pegel so ein, dass alles zu hören ist | Escucha cada pista y ajusta los niveles para que se oigan todas
+Clear mute and solo | Сбросить Mute и Solo | Mute und Solo aufheben | Quitar mute y solo
+Turns every track back on | Снова включает все дорожки | Schaltet alle Spuren wieder ein | Vuelve a activar todas las pistas
+Click shows the effects of this track below | Щелчок показывает эффекты этой дорожки внизу | Klick zeigt unten die Effekte dieser Spur | Clic muestra abajo los efectos de esta pista
+centre | центр | Mitte | centro
+{}% left | {}% влево | {}% links | {}% izquierda
+{}% right | {}% вправо | {}% rechts | {}% derecha
+Pan: {}. Double-click to centre | Панорама: {}. Двойной щелчок ставит в центр | Panorama: {}. Doppelklick zentriert | Panorama: {}. Doble clic lo centra
+Volume: {} dB. Double-click to reset, hold Shift for fine moves | Громкость: {} дБ. Двойной щелчок сбрасывает, Shift для точной настройки | Lautstärke: {} dB. Doppelklick setzt zurück, Shift für feine Bewegungen | Volumen: {} dB. Doble clic restablece, Shift para ajustes finos
+Effects | Эффекты | Effekte | Efectos
+Add effect | Добавить эффект | Effekt hinzufügen | Añadir efecto
+Adds an effect. Sound passes through them from left to right | Добавляет эффект. Звук идёт по ним слева направо | Fügt einen Effekt hinzu. Der Klang läuft von links nach rechts hindurch | Añade un efecto. El sonido los recorre de izquierda a derecha
+No effects on this track. Reverb is a good first one, it adds space | Эффектов нет. Начни с ревербератора, он добавит пространство | Keine Effekte auf dieser Spur. Hall ist ein guter erster, er gibt Raum | Sin efectos en esta pista. Empieza con el reverb, añade espacio
+Turns the effect on or off, to compare | Включает или выключает эффект для сравнения | Schaltet den Effekt zum Vergleichen ein oder aus | Activa o desactiva el efecto para comparar
+Remove effect | Удалить эффект | Effekt entfernen | Quitar efecto
+Move earlier in the chain | Раньше в цепочке | In der Kette nach vorn | Antes en la cadena
+Move later in the chain | Позже в цепочке | In der Kette nach hinten | Después en la cadena
+Listening to the tracks | Слушаю дорожки | Spuren werden analysiert | Escuchando las pistas
+Mixing cancelled | Сведение отменено | Mischen abgebrochen | Mezcla cancelada
+Levels are set. Ctrl+Z restores the old ones | Уровни подобраны. Ctrl+Z вернёт прежние | Pegel sind eingestellt. Ctrl+Z stellt die alten wieder her | Niveles ajustados. Ctrl+Z recupera los anteriores
+// File menu and dialogs
+New track | Новый трек | Neuer Track | Pista nueva
+Open | Открыть | Öffnen | Abrir
+Save | Сохранить | Speichern | Guardar
+Save as | Сохранить как | Speichern unter | Guardar como
+Export track to WAV | Экспорт трека в WAV | Track als WAV exportieren | Exportar pista a WAV
+Export each instrument to WAV | Экспорт дорожек в WAV | Jedes Instrument als WAV exportieren | Exportar cada instrumento a WAV
+Export notes to MIDI | Экспорт нот в MIDI | Noten als MIDI exportieren | Exportar notas a MIDI
+Import a sound | Импорт звука | Klang importieren | Importar un sonido
+Import a MIDI file | Импорт файла MIDI | MIDI-Datei importieren | Importar un archivo MIDI
+WAV audio | Звук WAV | WAV-Audio | Audio WAV
+Taktonia project | Проект Taktonia | Taktonia-Projekt | Proyecto de Taktonia
+Nothing to export yet: place at least one note | Пока нечего экспортировать: поставь хотя бы одну ноту | Noch nichts zu exportieren: setze mindestens eine Note | Aún no hay nada que exportar: pon al menos una nota
+Exporting the track | Экспорт трека | Track wird exportiert | Exportando la pista
+Exporting the instruments | Экспорт дорожек | Instrumente werden exportiert | Exportando los instrumentos
+Export cancelled | Экспорт отменён | Export abgebrochen | Exportación cancelada
+Exported: {} | Экспортировано: {} | Exportiert: {} | Exportado: {}
+Exported files: {}. Folder: {} | Экспортировано файлов: {}. Папка: {} | Exportierte Dateien: {}. Ordner: {} | Archivos exportados: {}. Carpeta: {}
+Saved: {} | Сохранено: {} | Gespeichert: {} | Guardado: {}
+The task stopped unexpectedly. Try again | Задача неожиданно остановилась. Попробуй ещё раз | Der Vorgang wurde unerwartet beendet. Versuche es erneut | La tarea se detuvo de forma inesperada. Inténtalo de nuevo
+Cancel | Отмена | Abbrechen | Cancelar
+Save changes? | Сохранить изменения? | Änderungen speichern? | ¿Guardar los cambios?
+{} has unsaved changes. | В проекте {} есть несохранённые изменения. | {} hat ungespeicherte Änderungen. | {} tiene cambios sin guardar.
+Do not save | Не сохранять | Nicht speichern | No guardar
+Done | Готово | Fertig | Listo
+Each template is a finished track. Change anything in it | Каждый шаблон это готовый трек. Менять в нём можно всё | Jede Vorlage ist ein fertiger Track. Alles daran lässt sich ändern | Cada plantilla es una pista terminada. Cambia lo que quieras
+Empty track | Пустой трек | Leerer Track | Pista vacía
+Open project | Открыть проект | Projekt öffnen | Abrir proyecto
+Restore last session | Вернуть прошлый сеанс | Letzte Sitzung wiederherstellen | Recuperar la última sesión
+// Help
+First steps | Первые шаги | Erste Schritte | Primeros pasos
+Press Space | Нажми пробел | Leertaste drücken | Pulsa Espacio
+The pattern plays in a loop | Паттерн играет по кругу | Das Pattern spielt in Schleife | El patrón suena en bucle
+Make a beat | Собери бит | Einen Beat bauen | Crea un ritmo
+Beat tab: click the cells | Вкладка «Бит»: щёлкай по клеткам | Tab Beat: Felder anklicken | Pestaña Ritmo: haz clic en las celdas
+Draw a melody | Нарисуй мелодию | Eine Melodie zeichnen | Dibuja una melodía
+Piano roll tab: with Lock to key on, notes stay in tune | Вкладка «Пианоролл»: с «Держать лад» фальши не будет | Tab Piano Roll: Mit An Tonart binden bleibt alles stimmig | Pestaña Piano roll: con Fijar tonalidad nada desafina
+Build the track | Собери трек | Den Track bauen | Construye la pista
+Arrange tab for the order of patterns, Mixer for effects | «Аранжировка» задаёт порядок паттернов, «Микшер» эффекты | Arrangement für die Reihenfolge der Patterns, Mixer für Effekte | Arreglo para el orden de los patrones, Mezclador para los efectos
+Export | Экспортируй | Exportieren | Exporta
+File, then Export track to MP3 | «Файл», затем «Экспорт трека в MP3» | Datei, dann Track als MP3 exportieren | Archivo y luego Exportar pista a MP3
+All first steps are done | Все первые шаги пройдены | Alle ersten Schritte sind erledigt | Todos los primeros pasos están hechos
+Keyboard | Клавиши | Tastatur | Teclado
+Space | Пробел | Leertaste | Espacio
+Play, stop | Играть, остановить | Abspielen, stoppen | Reproducir, parar
+Switch tabs | Вкладки | Tabs wechseln | Cambiar de pestaña
+Play notes | Играть ноты | Noten spielen | Tocar notas
+Octave down, up | Октава ниже, выше | Oktave tiefer, höher | Octava abajo, arriba
+Undo, redo | Отменить, вернуть | Rückgängig, wiederholen | Deshacer, rehacer
+Copy, paste, duplicate notes | Копировать, вставить, дублировать | Noten kopieren, einfügen, duplizieren | Copiar, pegar, duplicar notas
+Arrows | Стрелки | Pfeiltasten | Flechas
+Move selected notes | Двигать выделенные ноты | Gewählte Noten bewegen | Mover las notas elegidas
+Ctrl and + or - | Ctrl и + или - | Strg und + oder - | Ctrl y + o -
+Right click | Правая кнопка | Rechtsklick | Clic derecho
+Delete, or open a menu | Удалить или открыть меню | Löschen oder Menü öffnen | Borrar o abrir un menú
+Sounds and MIDI files can be dropped onto the window | Звуки и файлы MIDI можно перетащить в окно | Klänge und MIDI-Dateien lassen sich ins Fenster ziehen | Puedes soltar sonidos y archivos MIDI en la ventana
+// Messages
+Drop a sound, a MIDI file or a .takt project here | Сюда можно перетащить звук, MIDI или проект .takt | Hier kannst du einen Klang, MIDI oder ein .takt-Projekt ablegen | Suelta aquí un sonido, un MIDI o un proyecto .takt
+Audio moved to another device | Звук переключён на другое устройство | Audio läuft jetzt über ein anderes Gerät | El audio pasó a otro dispositivo
+This MIDI file has no notes | В этом MIDI-файле нет нот | Diese MIDI-Datei enthält keine Noten | Este archivo MIDI no tiene notas
+{}. Check the microphone and its permission in Windows settings | {}. Проверь микрофон и его разрешение в настройках Windows | {}. Prüfe das Mikrofon und seine Freigabe in den Windows-Einstellungen | {}. Revisa el micrófono y su permiso en la configuración de Windows
+The recording is too short | Запись слишком короткая | Die Aufnahme ist zu kurz | La grabación es demasiado corta
+Recorded: {}. Pitch correction is in the mixer, under Add effect | Записано: {}. Коррекция высоты есть в микшере, в «Добавить эффект» | Aufgenommen: {}. Tonhöhenkorrektur gibt es im Mixer unter Effekt hinzufügen | Grabado: {}. La corrección de tono está en el mezclador, en Añadir efecto
+Deleted: {}. Ctrl+Z brings it back | Удалено: {}. Ctrl+Z вернёт | Gelöscht: {}. Ctrl+Z holt es zurück | Eliminado: {}. Ctrl+Z lo recupera
+The last pattern cannot be deleted | Последний паттерн удалить нельзя | Das letzte Pattern lässt sich nicht löschen | No se puede eliminar el último patrón
+Sounds not found: {} | Не найдены звуки: {} | Klänge nicht gefunden: {} | Sonidos no encontrados: {}
+Could not open audio: {} | Не удалось открыть звук: {} | Audio konnte nicht geöffnet werden: {} | No se pudo abrir el audio: {}
+No speakers or headphones found | Не найдены колонки или наушники | Keine Lautsprecher oder Kopfhörer gefunden | No se encontraron altavoces ni auriculares
+The audio device does not respond: {} | Звуковая карта не отвечает: {} | Das Audiogerät antwortet nicht: {} | El dispositivo de audio no responde: {}
+Unsupported audio device format: {} | Неподдерживаемый формат звуковой карты: {} | Nicht unterstütztes Format des Audiogeräts: {} | Formato de dispositivo de audio no compatible: {}
+Audio did not start: {} | Звук не запустился: {} | Audio startete nicht: {} | El audio no se inició: {}
+Could not open the microphone: {} | Не удалось открыть микрофон: {} | Mikrofon konnte nicht geöffnet werden: {} | No se pudo abrir el micrófono: {}
+No microphone found | Микрофон не найден | Kein Mikrofon gefunden | No se encontró ningún micrófono
+The microphone does not respond: {} | Микрофон не отвечает: {} | Das Mikrofon antwortet nicht: {} | El micrófono no responde: {}
+Unsupported microphone format: {} | Неподдерживаемый формат микрофона: {} | Nicht unterstütztes Mikrofonformat: {} | Formato de micrófono no compatible: {}
+The microphone did not start: {} | Микрофон не запустился: {} | Das Mikrofon startete nicht: {} | El micrófono no se inició: {}
+Could not write {}: {} | Не удалось записать {}: {} | {} konnte nicht geschrieben werden: {} | No se pudo escribir {}: {}
+Could not open the file: {} | Не удалось открыть файл: {} | Datei konnte nicht geöffnet werden: {} | No se pudo abrir el archivo: {}
+Could not open {}: {} | Не удалось открыть {}: {} | {} konnte nicht geöffnet werden: {} | No se pudo abrir {}: {}
+This is not a Taktonia project, or the file is damaged | Это не проект Taktonia, или файл повреждён | Das ist kein Taktonia-Projekt, oder die Datei ist beschädigt | No es un proyecto de Taktonia o el archivo está dañado
+This WAV file is damaged | Этот WAV-файл повреждён | Diese WAV-Datei ist beschädigt | Este archivo WAV está dañado
+This kind of WAV is not supported. Save it as 16-bit WAV | Такой вид WAV не поддерживается. Сохрани файл как WAV 16 бит | Diese Art von WAV wird nicht unterstützt. Speichere sie als 16-Bit-WAV | Este tipo de WAV no es compatible. Guárdalo como WAV de 16 bits
+The file is empty | Файл пустой | Die Datei ist leer | El archivo está vacío
+Could not read the MIDI file | Не удалось прочитать MIDI-файл | MIDI-Datei konnte nicht gelesen werden | No se pudo leer el archivo MIDI
+The window did not open: {}. Updating the graphics driver usually helps | Окно не открылось: {}. Обычно помогает обновление драйвера видеокарты | Das Fenster ließ sich nicht öffnen: {}. Meist hilft ein Update des Grafiktreibers | La ventana no se abrió: {}. Suele ayudar actualizar el controlador gráfico
+// Real instruments
+Live instrument | Живой инструмент | Echtes Instrument | Instrumento real
+Recordings of real instruments | Записи настоящих инструментов | Aufnahmen echter Instrumente | Grabaciones de instrumentos reales
+Pianos | Пианино | Klaviere | Pianos
+Grand, upright, felt and other pianos | Рояль, пианино, фетровое и другие | Flügel, Klavier, Filzklavier und mehr | Piano de cola, vertical, con fieltro y otros
+Upright piano | Пианино | Klavier | Piano vertical
+Honky-tonk | Расстроенное пианино | Honky-Tonk | Honky-tonk
+Electric grand | Электророяль | E-Flügel | Piano eléctrico de cola
+Harpsichord | Клавесин | Cembalo | Clavecín
+Electric keys | Электропиано | E-Pianos | Teclas eléctricas
+Rhodes, Wurlitzer, clav, celesta, music box | Rhodes, Wurlitzer, клавинет, челеста, музыкальная шкатулка | Rhodes, Wurlitzer, Clavinet, Celesta, Spieluhr | Rhodes, Wurlitzer, clavinet, celesta, caja de música
+Rhodes | Rhodes | Rhodes | Rhodes
+Wurlitzer | Wurlitzer | Wurlitzer | Wurlitzer
+Pianet | Pianet | Pianet | Pianet
+Eighties keys | Клавиши восьмидесятых | Achtziger-Piano | Teclas de los ochenta
+Clavinet | Клавинет | Clavinet | Clavinet
+Celesta | Челеста | Celesta | Celesta
+Organs | Органы | Orgeln | Órganos
+Church, jazz and rock organs, accordion, harmonica | Церковный, джазовый и рок-орган, аккордеон, губная гармошка | Kirchen-, Jazz- und Rockorgel, Akkordeon, Mundharmonika | Órgano de iglesia, de jazz y de rock, acordeón, armónica
+Rock organ | Рок-орган | Rockorgel | Órgano de rock
+Accordion | Аккордеон | Akkordeon | Acordeón
+Harmonica | Губная гармошка | Mundharmonika | Armónica
+Guitars | Гитары | Gitarren | Guitarras
+Acoustic, electric and distorted, banjo, sitar, koto | Акустические, электрические, с перегрузом, банджо, ситар, кото | Akustisch, elektrisch, verzerrt, Banjo, Sitar, Koto | Acústicas, eléctricas, con distorsión, banjo, sitar, koto
+Nylon guitar | Классическая гитара | Konzertgitarre | Guitarra de nailon
+Steel guitar | Акустическая гитара | Westerngitarre | Guitarra acústica
+Clean electric | Чистая электрогитара | E-Gitarre, clean | Eléctrica limpia
+Twang guitar | Кантри-гитара | Twang-Gitarre | Guitarra country
+Jazz guitar | Джазовая гитара | Jazzgitarre | Guitarra de jazz
+Distorted guitar | Гитара с перегрузом | Verzerrte Gitarre | Guitarra distorsionada
+Banjo | Банджо | Banjo | Banjo
+Sitar | Ситар | Sitar | Sitar
+Koto | Кото | Koto | Koto
+Basses | Басы | Bässe | Bajos
+Bass guitars and a double bass | Бас-гитары и контрабас | E-Bässe und ein Kontrabass | Bajos eléctricos y contrabajo
+Finger bass | Бас-гитара пальцами | Fingerbass | Bajo con dedos
+Growl bass | Рычащий бас | Growl-Bass | Bajo gruñón
+Upright bass | Контрабас | Kontrabass | Contrabajo
+Slap bass | Слэп-бас | Slap-Bass | Bajo slap
+Fretless bass | Безладовый бас | Fretless-Bass | Bajo sin trastes
+Trumpet, horn, trombone, tuba and the whole section | Труба, валторна, тромбон, туба и вся секция | Trompete, Horn, Posaune, Tuba und der ganze Satz | Trompeta, trompa, trombón, tuba y la sección completa
+Trumpet | Труба | Trompete | Trompeta
+Muted trumpet | Труба с сурдиной | Gedämpfte Trompete | Trompeta con sordina
+French horn | Валторна | Waldhorn | Trompa
+Trombone | Тромбон | Posaune | Trombón
+Tuba | Туба | Tuba | Tuba
+Brass section | Секция медных | Bläsersatz | Sección de metales
+Saxophones | Саксофоны | Saxophone | Saxofones
+Alto, tenor and baritone | Альт, тенор и баритон | Alt, Tenor und Bariton | Alto, tenor y barítono
+Alto sax | Альт-саксофон | Altsaxophon | Saxo alto
+Tenor sax | Тенор-саксофон | Tenorsaxophon | Saxo tenor
+Baritone sax | Баритон-саксофон | Baritonsaxophon | Saxo barítono
+Woodwinds | Деревянные духовые | Holzbläser | Viento madera
+Flute, clarinet, oboe, bassoon and more | Флейта, кларнет, гобой, фагот и другие | Flöte, Klarinette, Oboe, Fagott und mehr | Flauta, clarinete, oboe, fagot y más
+Flute | Флейта | Querflöte | Flauta
+Clarinet | Кларнет | Klarinette | Clarinete
+Oboe | Гобой | Oboe | Oboe
+Bassoon | Фагот | Fagott | Fagot
+Piccolo | Флейта-пикколо | Piccoloflöte | Flautín
+Recorder | Блокфлейта | Blockflöte | Flauta dulce
+Pan flute | Пан-флейта | Panflöte | Flauta de Pan
+Strings | Струнные | Streicher | Cuerdas
+Violins, cellos, the whole section, harp | Скрипки, виолончели, вся секция, арфа | Geigen, Celli, das ganze Ensemble, Harfe | Violines, chelos, la sección completa, arpa
+String section | Струнная секция | Streicherensemble | Sección de cuerdas
+Violin | Скрипка | Geige | Violín
+Cellos | Виолончели | Celli | Chelos
+Tremolo strings | Струнные, тремоло | Streicher, Tremolo | Cuerdas en trémolo
+Choir singing ah and ooh | Хор поёт «а» и «у» | Chor singt Ah und Uh | Coro cantando «ah» y «uh»
+Choir ah | Хор «а» | Chor Ah | Coro «ah»
+Choir ooh | Хор «у» | Chor Uh | Coro «uh»
+Bells and mallets | Колокольчики и маримбы | Glocken und Mallets | Campanas y láminas
+Vibraphone, marimba, bells, kalimba, timpani | Вибрафон, маримба, колокола, калимба, литавры | Vibraphon, Marimba, Glocken, Kalimba, Pauken | Vibráfono, marimba, campanas, kalimba, timbales
+Vibraphone | Вибрафон | Vibraphon | Vibráfono
+Xylophone | Ксилофон | Xylophon | Xilófono
+Glockenspiel | Глокеншпиль | Glockenspiel | Glockenspiel
+Tubular bells | Трубчатые колокола | Röhrenglocken | Campanas tubulares
+Kalimba | Калимба | Kalimba | Kalimba
+Steel drums | Стальные барабаны | Steeldrums | Tambores de acero
+Timpani | Литавры | Pauken | Timbales
+Drums | Ударные | Schlagzeug | Batería
+20 drums, cymbals and percussion | 20 барабанов, тарелок и перкуссии | 20 Trommeln, Becken und Percussion | 20 tambores, platos y percusión
+Synthesizers | Синтезаторы | Synthesizer | Sintetizadores
+Leads, pads, 808 bass, FM and other electronic sounds | Лиды, пэды, бас 808, FM и другая электроника | Leads, Pads, 808-Bass, FM und andere elektronische Klänge | Leads, pads, bajo 808, FM y otros sonidos electrónicos
+Your own sound | Свой звук | Eigener Klang | Tu propio sonido
+Tambourine | Бубен | Tamburin | Pandereta
+Bongo | Бонго | Bongo | Bongó
+Claves | Клавес | Claves | Claves
+Woodblock | Деревянная коробочка | Woodblock | Caja china
+Guiro | Гуиро | Guiro | Güiro
+Low tom | Низкий том | Tiefes Tom | Tom grave
+Cajon | Кахон | Cajón | Cajón
+Kit | Установка | Kit | Kit
+Studio | Студия | Studio | Estudio
+Machine | Драм-машина | Maschine | Máquina
+Studio is a natural recording, Pop is tight and dry, Machine is a drum synthesizer | Студия звучит естественно, Поп плотно и сухо, Драм-машина это синтезатор | Studio klingt natürlich, Pop straff und trocken, Maschine ist ein Drum-Synthesizer | Estudio es una grabación natural, Pop es seco y compacto, Máquina es un sintetizador
+A natural kit recorded in a room | Живая установка, записанная в комнате | Natürliches Schlagzeug im Raum | Batería natural grabada en una sala
+Dry and tight drums for songs | Сухие и плотные барабаны для песен | Trockene, straffe Drums für Songs | Batería seca y compacta para canciones
+Synthesized drums for electronic music | Синтезированные барабаны для электроники | Synthetische Drums für elektronische Musik | Batería sintetizada para música electrónica
+Dynamics | Динамика | Dynamik | Dinámica
+How much softer the quiet notes are | Насколько тише звучат слабые ноты | Wie viel leiser leise Noten sind | Cuánto más suaves son las notas débiles
+Ensemble | Ансамбль | Ensemble | Conjunto
+Adds a second player, slightly out of tune with the first | Добавляет второго музыканта, чуть расстроенного с первым | Fügt einen zweiten, leicht verstimmten Spieler hinzu | Añade un segundo músico, algo desafinado del primero
+From dull to bright, the middle is the recording as it is | От глухого к яркому, посередине запись как есть | Von dumpf bis hell, in der Mitte die Aufnahme pur | De opaco a brillante, en el centro la grabación tal cual
+Moves the notes up or down in semitones | Сдвигает ноты вверх или вниз по полутонам | Verschiebt die Noten in Halbtönen | Sube o baja las notas en semitonos
+Digital piano | Цифровое пианино | Digitalpiano | Piano digital
+Digital strings | Цифровые струны | Digitale Saiten | Cuerdas digitales
+Digital organ | Цифровой орган | Digitalorgel | Órgano digital
+Digital choir | Цифровой хор | Digitalchor | Coro digital
+Piano built from pure tones | Пианино, собранное из чистых тонов | Klavier aus reinen Tönen | Piano creado con tonos puros
+Digital grand | Цифровой рояль | Digitalflügel | Piano de cola digital
+Soft digital piano | Мягкое цифровое пианино | Weiches Digitalpiano | Piano digital suave
+Detuned piano | Расстроенное цифровое | Verstimmtes Piano | Piano desafinado
+FM piano | FM-пианино | FM-Piano | Piano FM
+Slow beat, felt piano, vinyl crackle | Медленный бит, приглушённое пианино, треск винила | Langsamer Beat, Filzklavier, Vinylknistern | Ritmo lento, piano con fieltro, crujido de vinilo
+Steady kick, pumping piano chords | Ровная бочка, качающие аккорды пианино | Gerade Kick, pumpende Pianoakkorde | Bombo constante, acordes de piano con bombeo
+Rock | Рок | Rock | Rock
+Distorted guitar, organ, live drums | Гитара с перегрузом, орган, живые барабаны | Verzerrte Gitarre, Orgel, echtes Schlagzeug | Guitarra distorsionada, órgano, batería real
+Jazz | Джаз | Jazz | Jazz
+Walking double bass, piano, saxophone | Шагающий контрабас, рояль, саксофон | Walking Bass, Klavier, Saxophon | Contrabajo caminante, piano, saxofón
+Orchestra | Оркестр | Orchester | Orquesta
+Strings, French horn, timpani and harp | Струнные, валторна, литавры | Streicher, Waldhorn, Pauken | Cuerdas, trompa y timbales
+Loading | Загружается | Lädt | Cargando
+Adds this instrument to the track | Добавляет этот инструмент в трек | Fügt dieses Instrument hinzu | Añade este instrumento a la pista
+Takes any sound from the computer: WAV, MP3, M4A or FLAC | Берёт любой звук с компьютера: WAV, MP3, M4A или FLAC | Nimmt jeden Klang vom Computer: WAV, MP3, M4A oder FLAC | Usa cualquier sonido del ordenador: WAV, MP3, M4A o FLAC
+Pianos, guitars, brass, strings, drums, synthesizers or your own sound | Пианино, гитары, медные, струнные, ударные, синтезаторы или свой звук | Klaviere, Gitarren, Blech, Streicher, Drums, Synthesizer oder eigener Klang | Pianos, guitarras, metales, cuerdas, batería, sintetizadores o tu propio sonido
+The sound library is missing. Download the program again | Не найдена библиотека звуков. Скачайте программу заново | Die Klangbibliothek fehlt. Lade das Programm neu herunter | Falta la biblioteca de sonidos. Descarga el programa de nuevo
+About the sounds | Откуда звуки | Über die Klänge | Sobre los sonidos
+Real instruments recorded by these people. The recordings were trimmed, tuned and compressed for Taktonia | Живые инструменты записали эти люди. Для Taktonia записи обрезаны, настроены и сжаты | Echte Instrumente, aufgenommen von diesen Leuten. Für Taktonia geschnitten, gestimmt und komprimiert | Instrumentos reales grabados por estas personas. Las grabaciones se recortaron, afinaron y comprimieron para Taktonia
+// Tempo
+Slower | Медленнее | Langsamer | Más lento
+Faster | Быстрее | Schneller | Más rápido
+One beat per minute slower or faster. Hold to keep going | На один удар в минуту медленнее или быстрее. Держите, чтобы менять дальше | Ein Schlag pro Minute langsamer oder schneller. Halten läuft weiter | Un pulso por minuto menos o más. Mantén pulsado para seguir
+Tempo in beats per minute. Drag sideways or turn the wheel, double-click to type, right click for common tempos | Темп в ударах в минуту. Тяните вбок или крутите колесо, двойной щелчок вводит число, правый показывает привычные темпы | Tempo in Schlägen pro Minute. Seitlich ziehen oder Mausrad, Doppelklick zum Tippen, Rechtsklick für übliche Tempi | Tempo en pulsos por minuto. Arrastra o usa la rueda, doble clic para escribir, clic derecho para tempos comunes
+Ballad | Баллада | Ballade | Balada
+Hip-hop | Хип-хоп | Hip-Hop | Hip-hop
+Half tempo | Вдвое медленнее | Halbes Tempo | Mitad del tempo
+Double tempo | Вдвое быстрее | Doppeltes Tempo | Doble tempo
+Type a number | Ввести число | Zahl eingeben | Escribir un número
+// Канал и режим Advanced
+Arp gate | Гейт арп. | Arp-Gate | Gate arp.
+Arp rate | Шаг арп. | Arp-Tempo | Ritmo arp.
+Arpeggiator | Арпеджиатор | Arpeggiator | Arpegiador
+Cents | Центы | Cent | Centésimas
+Down | Вниз | Abwärts | Abajo
+Duck | Глубина | Absenkung | Atenuación
+Fine tuning, 100 cents make one semitone | Точная настройка, 100 центов это один полутон | Feinstimmung, 100 Cent sind ein Halbton | Afinación fina, 100 centésimas son un semitono
+Flips the wave. Helps when two layered kicks cancel each other | Переворачивает волну. Помогает, когда две бочки гасят друг друга | Dreht die Welle um. Hilft, wenn sich zwei Kicks gegenseitig auslöschen | Invierte la onda. Ayuda cuando dos bombos superpuestos se cancelan
+Gate | Гейт | Gate | Gate
+How far the channel dips on every hit of the source | Насколько канал приседает на каждый удар источника | Wie weit der Kanal bei jedem Schlag der Quelle absinkt | Cuánto baja el canal con cada golpe de la fuente
+How fast the channel comes back after the hit | Как быстро канал возвращается после удара | Wie schnell der Kanal nach dem Schlag zurückkommt | Con qué rapidez vuelve el canal después del golpe
+How many notes may sound at once. 1 makes the channel monophonic, 0 removes the limit | Сколько нот может звучать сразу. 1 делает канал одноголосным, 0 снимает ограничение | Wie viele Noten gleichzeitig klingen dürfen. 1 macht den Kanal einstimmig, 0 hebt die Grenze auf | Cuántas notas pueden sonar a la vez. 1 hace el canal monofónico, 0 quita el límite
+How many octaves the arpeggiator climbs | На сколько октав поднимается арпеджиатор | Über wie viele Oktaven der Arpeggiator läuft | Cuántas octavas sube el arpegiador
+How much of the channel goes to bus A | Сколько звука канала идёт на шину A | Wie viel vom Kanal auf Bus A geht | Cuánto del canal va al bus A
+How much of the channel goes to bus B | Сколько звука канала идёт на шину B | Wie viel vom Kanal auf Bus B geht | Cuánto del canal va al bus B
+How much of the project swing this channel follows | Насколько канал следует свингу проекта | Wie stark der Kanal dem Swing des Projekts folgt | Cuánto sigue este canal el swing del proyecto
+How often the arpeggiator plays | Как часто играет арпеджиатор | Wie oft der Arpeggiator spielt | Con qué frecuencia toca el arpegiador
+Inverted | Обратная | Invertiert | Invertida
+Late | Позже | Später | Retraso
+Length of every arpeggiator note | Длина каждой ноты арпеджиатора | Länge jeder Arpeggiator-Note | Duración de cada nota del arpegiador
+Normal | Обычная | Normal | Normal
+Octaves | Октавы | Oktaven | Octavas
+Pitch and voices | Высота и голоса | Tonhöhe und Stimmen | Tono y voces
+Plays the channel later by a part of a step | Играет канал позже на часть шага | Spielt den Kanal um einen Teil eines Schritts später | Toca el canal más tarde, en una parte de un paso
+Plays the notes of a held chord one after another | Играет ноты взятого аккорда по очереди | Spielt die Noten eines gehaltenen Akkords nacheinander | Toca una tras otra las notas de un acorde mantenido
+Polarity | Фаза | Phase | Fase
+Random | Случайно | Zufall | Aleatorio
+Recovery | Возврат | Erholung | Recuperación
+Send A | Посыл A | Send A | Envío A
+Send B | Посыл B | Send B | Envío B
+Sends | Посылы | Sends | Envíos
+Shortens or stretches every note | Укорачивает или растягивает каждую ноту | Kürzt oder dehnt jede Note | Acorta o alarga cada nota
+Sidechain | Сайдчейн | Sidechain | Sidechain
+Stereo | Стерео | Stereo | Estéreo
+Swing | Свинг | Swing | Swing
+Timing | Ритм | Timing | Tiempo
+Up | Вверх | Aufwärts | Arriba
+Up and down | Вверх и вниз | Auf und ab | Arriba y abajo
+Voice limit | Голоса | Stimmen | Voces
+Reverb bus | Реверберация | Hall-Bus | Bus de reverb
+Delay bus | Эхо | Delay-Bus | Bus de delay
+Basic | Basic | Basic | Basic
+Advanced | Advanced | Advanced | Advanced
+Add as a new channel | Добавить новым каналом | Als neuen Kanal hinzufügen | Añadir como canal nuevo
+Adds a channel with this sound | Добавляет канал с этим звуком | Fügt einen Kanal mit diesem Klang hinzu | Añade un canal con este sonido
+Adds an effect. Sound passes through them from top to bottom | Добавляет эффект. Звук проходит через них сверху вниз | Fügt einen Effekt hinzu. Der Klang läuft von oben nach unten hindurch | Añade un efecto. El sonido pasa por ellos de arriba abajo
+All | Все | Alle | Todos
+All sounds by family. Click plays a sound, double-click adds it | Все звуки по семействам. Щелчок играет звук, двойной щелчок добавляет | Alle Klänge nach Familien. Klick spielt einen Klang, Doppelklick fügt ihn hinzu | Todos los sonidos por familias. Un clic lo toca, doble clic lo añade
+Arpeggiate | Разложить аккорды | Arpeggieren | Arpegiar
+At bar {} | С такта {} | Ab Takt {} | Desde el compás {}
+Bends every note by up to 12 semitones. Hold Shift for steps smaller than a semitone | Сдвигает высоту каждой ноты, до 12 полутонов. С Shift шаг мельче полутона | Verstimmt jede Note um bis zu 12 Halbtöne. Mit Shift geht es feiner als ein Halbton | Desafina cada nota hasta 12 semitonos. Con Shift, en pasos menores que un semitono
+Browser | Браузер | Browser | Navegador
+Bus | Шина | Bus | Bus
+Channel | Канал | Kanal | Canal
+Channel rack | Каналы | Kanäle | Canales
+Chop into steps | Нарезать по сетке | In Schritte schneiden | Cortar en pasos
+Clear channel | Очистить канал | Kanal leeren | Vaciar el canal
+Click plays the sound, double-click adds a channel, right click shows more | Щелчок играет звук, двойной щелчок добавляет канал, правая кнопка открывает меню | Klick spielt den Klang, Doppelklick fügt einen Kanal hinzu, Rechtsklick zeigt mehr | Un clic toca el sonido, doble clic añade un canal, clic derecho muestra más
+Click selects the channel and plays it, double-click opens its notes, right click shows actions | Щелчок выбирает канал и играет его, двойной щелчок открывает ноты, правая кнопка открывает меню | Klick wählt den Kanal und spielt ihn, Doppelklick öffnet die Noten, Rechtsklick zeigt Aktionen | Un clic elige el canal y lo toca, doble clic abre sus notas, clic derecho muestra acciones
+Click shows the effects of this strip on the right | Щелчок показывает эффекты этой полосы справа | Klick zeigt rechts die Effekte dieses Kanalzugs | Un clic muestra a la derecha los efectos de esta tira
+Click turns the channel on or off, right click leaves only this one | Щелчок включает и выключает канал, правая кнопка оставляет только его | Klick schaltet den Kanal ein oder aus, Rechtsklick lässt nur ihn an | Un clic activa o apaga el canal, clic derecho deja solo este
+Clip | Перегруз | Clip | Satura
+CPU | ЦП | CPU | CPU
+Crescendo | Крещендо | Crescendo | Crescendo
+Decrescendo | Диминуэндо | Decrescendo | Decrescendo
+Dip under | Приседать под | Absenken unter | Bajar con
+Dips under: {} | Приседает под: {} | Senkt sich unter: {} | Baja con: {}
+Double-click a sound in the browser to add a channel | Щёлкни дважды по звуку в браузере, чтобы добавить канал | Doppelklick auf einen Klang im Browser fügt einen Kanal hinzu | Haz doble clic en un sonido del navegador para añadir un canal
+Drag to resize the windows, double-click to make them equal | Тяни, чтобы изменить размер окон, двойной щелчок делает их равными | Ziehen ändert die Fenstergröße, Doppelklick macht sie gleich groß | Arrastra para cambiar el tamaño, doble clic las iguala
+Draw: click adds a note, drag its edge to resize | Карандаш: щелчок ставит ноту, край тянется | Zeichnen: Klick setzt eine Note, am Rand ziehen ändert die Länge | Dibujar: un clic añade una nota, arrastra el borde para alargarla
+Effects of the strip selected in the mixer | Эффекты полосы, выбранной в микшере | Effekte des im Mixer gewählten Kanalzugs | Efectos de la tira elegida en el mezclador
+Erase: drag over notes to delete them | Ластик: веди по нотам, чтобы удалить их | Radieren: über Noten ziehen, um sie zu löschen | Borrar: arrastra sobre las notas para eliminarlas
+Every hit of the chosen channel turns this one down for a moment. Usually bass under the kick | Каждый удар выбранного канала на миг приглушает этот. Обычно так ставят бас под бочку | Jeder Schlag des gewählten Kanals macht diesen kurz leiser. Üblich ist Bass unter der Kick | Cada golpe del canal elegido baja este por un momento. Lo habitual es el bajo con el bombo
+Every instrument with its steps, pan and volume | Все инструменты: шаги, панорама и громкость | Jedes Instrument mit Schritten, Panorama und Lautstärke | Cada instrumento con sus pasos, panorama y volumen
+Everything on one screen, laid out like FL Studio: browser, playlist, channel rack, piano roll, mixer | Всё на одном экране, расставлено как в FL Studio: браузер, плейлист, каналы, пианоролл, микшер | Alles auf einem Bildschirm, angeordnet wie in FL Studio: Browser, Playlist, Kanäle, Pianorolle, Mixer | Todo en una pantalla, ordenado como en FL Studio: navegador, playlist, canales, piano roll, mezclador
+Faders, sends, buses and effects | Фейдеры, посылы, шины и эффекты | Fader, Sends, Busse und Effekte | Faders, envíos, buses y efectos
+Fill every step | Каждый шаг | Jeden Schritt füllen | Llenar cada paso
+Fill every 2 steps | Каждый 2-й шаг | Jeden 2. Schritt füllen | Llenar cada 2 pasos
+Fill every 4 steps | Каждый 4-й шаг | Jeden 4. Schritt füllen | Llenar cada 4 pasos
+Fill every 8 steps | Каждый 8-й шаг | Jeden 8. Schritt füllen | Llenar cada 8 pasos
+Fills the whole centre with this window, one more click brings the other one back | Разворачивает окно на весь центр, ещё один щелчок возвращает соседнее | Füllt die ganze Mitte mit diesem Fenster, ein weiterer Klick holt das andere zurück | Llena todo el centro con esta ventana, otro clic devuelve la otra
+Fills, shifts and varies the steps of the selected channel | Заполняет, сдвигает и меняет шаги выбранного канала | Füllt, verschiebt und variiert die Schritte des gewählten Kanals | Llena, desplaza y varía los pasos del canal elegido
+Flip upside down | Перевернуть по высоте | Auf den Kopf stellen | Voltear en vertical
+Glue together | Склеить | Zusammenkleben | Pegar
+Graph | График | Graph | Gráfico
+How hard every note is played | С какой силой сыграна каждая нота | Wie kräftig jede Note gespielt wird | Con qué fuerza se toca cada nota
+Humanize | Оживить | Vermenschlichen | Humanizar
+Insert 4 bars | Вставить 4 такта | 4 Takte einfügen | Insertar 4 compases
+Invert down | Обращение вниз | Umkehrung abwärts | Inversión abajo
+Invert up | Обращение вверх | Umkehrung aufwärts | Inversión arriba
+Legato | Легато | Legato | Legato
+Load into {} | Поставить на канал {} | In {} laden | Cargar en {}
+Make a unique copy | Сделать отдельной копией | Eigene Kopie erstellen | Crear una copia única
+Melodic | Мелодии | Melodisch | Melódicos
+Move the playhead onto a block of the selected pattern first | Сначала поставь курсор на блок выбранного паттерна | Setze zuerst den Abspielkopf auf einen Block des gewählten Patterns | Primero lleva el cursor a un bloque del patrón elegido
+Moves every hit a little later than the grid | Сдвигает каждый удар чуть позже сетки | Schiebt jeden Schlag etwas hinter das Raster | Retrasa un poco cada golpe respecto a la rejilla
+
+Mute or unmute | Заглушить или вернуть | Stumm oder laut schalten | Silenciar o activar
+Mute: click a note to silence it | Заглушить: щёлкни по ноте, и она замолчит | Stumm: Klick auf eine Note schaltet sie stumm | Silenciar: haz clic en una nota para callarla
+Next pattern. Key + | Следующий паттерн. Клавиша + | Nächstes Pattern. Taste + | Patrón siguiente. Tecla +
+Previous pattern. Key - | Предыдущий паттерн. Клавиша - | Voriges Pattern. Taste - | Patrón anterior. Tecla -
+Next sound | Следующий звук | Nächster Klang | Sonido siguiente
+Previous sound | Предыдущий звук | Voriger Klang | Sonido anterior
+Switch patterns | Сменить паттерн | Pattern wechseln | Cambiar de patrón
+Channel rack, F6: click the cells | Каналы, F6: щёлкай по клеткам | Kanäle, F6: klicke auf die Felder | Canales, F6: haz clic en las celdas
+Piano roll, F7: with Lock to key on, notes stay in tune | Пианоролл, F7: с «Держать лад» фальши не будет | Piano Roll, F7: mit „An Tonart binden“ klingt alles richtig | Piano roll, F7: con Fijar tonalidad las notas no desafinan
+Playlist, F5, for the order of patterns, Mixer, F9, for effects | Плейлист, F5, задаёт порядок паттернов, микшер, F9, эффекты | Playlist, F5, für die Reihenfolge der Patterns, Mixer, F9, für Effekte | Playlist, F5, para el orden de los patrones, mezclador, F9, para los efectos
+Notes | Ноты | Noten | Notas
+Notes of the selected channel | Ноты выбранного канала | Noten des gewählten Kanals | Notas del canal elegido
+Nothing | Ничего | Nichts | Nada
+Nothing found | Ничего не нашлось | Nichts gefunden | No se encontró nada
+One page at a time, with only what you need to make a track | По одной странице, только то, что нужно для трека | Eine Seite nach der anderen, nur mit dem Nötigsten für einen Track | Una página a la vez, solo con lo necesario para hacer un tema
+Paint: drag to fill the grid with notes | Кисть: веди, чтобы заполнить сетку нотами | Pinsel: ziehen füllt das Raster mit Noten | Pincel: arrastra para llenar la rejilla de notas
+Pan | Панорама | Panorama | Panorama
+Playlist | Плейлист | Playlist | Playlist
+Quantize start only | Выровнять только начало | Nur Anfang quantisieren | Cuantizar solo el inicio
+
+Random velocity | Случайная сила | Zufällige Anschlagstärke | Fuerza aleatoria
+Remove 4 bars | Вырезать 4 такта | 4 Takte entfernen | Quitar 4 compases
+Reset pan, pitch and shift | Сбросить панораму, высоту и сдвиг | Panorama, Tonhöhe und Versatz zurücksetzen | Restablecer panorama, tono y desfase
+Search sounds | Найти звук | Klänge suchen | Buscar sonidos
+Select: drag a frame around notes | Выделение: обведи ноты рамкой | Auswählen: einen Rahmen um Noten ziehen | Seleccionar: arrastra un marco alrededor de las notas
+Send A: {}% to the first bus | Посыл A: {}% на первую шину | Send A: {}% auf den ersten Bus | Envío A: {}% al primer bus
+Send B: {}% to the second bus | Посыл B: {}% на вторую шину | Send B: {}% auf den zweiten Bus | Envío B: {}% al segundo bus
+Shift | Сдвиг | Versatz | Desfase
+Shift left | Сдвинуть влево | Nach links schieben | Mover a la izquierda
+Shift right | Сдвинуть вправо | Nach rechts schieben | Mover a la derecha
+Shows every channel | Показывает все каналы | Zeigt alle Kanäle | Muestra todos los canales
+Shows only channels with notes | Показывает только каналы с нотами | Zeigt nur Kanäle mit Noten | Muestra solo los canales con notas
+Shows only drums and samples | Показывает только ударные и сэмплы | Zeigt nur Drums und Samples | Muestra solo batería y samples
+Shows velocity, pan, pitch and shift of every hit under the steps | Показывает под шагами силу, панораму, высоту и сдвиг каждого удара | Zeigt unter den Schritten Anschlag, Panorama, Tonhöhe und Versatz jedes Schlags | Muestra bajo los pasos la fuerza, el panorama, el tono y el desfase de cada golpe
+Sidechain: this track dips under another one. Click to choose which | Сайдчейн: дорожка приседает под другую. Щёлкни, чтобы выбрать под какую | Sidechain: Diese Spur senkt sich unter eine andere. Klick wählt welche | Sidechain: esta pista baja con otra. Haz clic para elegir cuál
+Slice: click a note to cut it in two | Нож: щёлкни по ноте, чтобы разрезать её | Schneiden: Klick teilt eine Note in zwei | Cortar: haz clic en una nota para partirla en dos
+Sound, tuning, arpeggiator and routing of the selected channel | Звук, строй, арпеджиатор и маршрут выбранного канала | Klang, Stimmung, Arpeggiator und Routing des gewählten Kanals | Sonido, afinación, arpegiador y rutas del canal elegido
+Split all blocks | Разрезать все блоки | Alle Blöcke teilen | Dividir todos los bloques
+Staccato | Стаккато | Staccato | Staccato
+Steps | Шаги | Schritte | Pasos
+Strum | Перебор струн | Strumming | Rasgueo
+
+The pattern you are editing. Click to choose another one, right click shows actions | Паттерн, который сейчас правится. Щелчок выбирает другой, правая кнопка открывает меню | Das Pattern, das du bearbeitest. Klick wählt ein anderes, Rechtsklick zeigt Aktionen | El patrón que estás editando. Un clic elige otro, clic derecho muestra acciones
+The whole track: blocks of patterns and automation | Весь трек: блоки паттернов и автоматизация | Der ganze Track: Pattern-Blöcke und Automation | Todo el tema: bloques de patrones y automatización
+Tools | Правка | Werkzeuge | Herramientas
+Twice as long | Вдвое длиннее | Doppelt so lang | El doble de largo
+Twice as short | Вдвое короче | Halb so lang | La mitad de largo
+Wave, spectrum, the highest peaks of the last two seconds, processor load and the number of notes sounding now | Волна, спектр, самые высокие пики за две секунды, загрузка процессора и число звучащих нот | Welle, Spektrum, höchste Spitzen der letzten zwei Sekunden, Prozessorlast und Zahl der klingenden Noten | Onda, espectro, los picos más altos de los últimos dos segundos, carga del procesador y número de notas que suenan
+Where every note sits between left and right | Где стоит каждая нота между левым и правым | Wo jede Note zwischen links und rechts sitzt | Dónde está cada nota entre izquierda y derecha
+Works at the playhead: insert or remove bars, split a block, make a unique copy | Работает у курсора: вставить или вырезать такты, разрезать блок, сделать отдельную копию | Wirkt am Abspielkopf: Takte einfügen oder entfernen, Block teilen, eigene Kopie erstellen | Actúa en el cursor: insertar o quitar compases, dividir un bloque, crear una copia única
+Works on the selected notes, or on all of them if nothing is selected | Действует на отмеченные ноты, а если ничего не отмечено, то на все | Wirkt auf die ausgewählten Noten oder auf alle, wenn nichts ausgewählt ist | Actúa sobre las notas elegidas, o sobre todas si no hay ninguna elegida
+// Редактор нот: буфер, масштаб, длина
+Copy | Копировать | Kopieren | Copiar
+Cut | Вырезать | Ausschneiden | Cortar
+Paste | Вставить | Einfügen | Pegar
+Repeat to the end | Повторить до конца | Bis zum Ende wiederholen | Repetir hasta el final
+Clipboard | Буфер | Zwischenablage | Portapapeles
+Fit | Целиком | Alles | Todo
+Extend | Удлинить | Verlängern | Alargar
+Copies the selected notes, or all of them. Ctrl+C | Копирует выделенные ноты, а без выделения все. Ctrl+C | Kopiert die ausgewählten Noten, sonst alle. Strg+C | Copia las notas seleccionadas o todas. Ctrl+C
+Copies the selected notes and removes them. Ctrl+X | Копирует выделенные ноты и убирает их. Ctrl+X | Kopiert die ausgewählten Noten und entfernt sie. Strg+X | Copia las notas seleccionadas y las quita. Ctrl+X
+Puts the copied notes right after the selected ones. Ctrl+V | Ставит скопированные ноты сразу после выделенных. Ctrl+V | Setzt die kopierten Noten direkt hinter die ausgewählten. Strg+V | Pone las notas copiadas justo después de las seleccionadas. Ctrl+V
+Repeats the selected notes right after themselves. If nothing is selected, repeats the whole melody. Ctrl+D | Повторяет выделенные ноты сразу после них. Без выделения повторяет всю мелодию. Ctrl+D | Wiederholt die ausgewählten Noten direkt danach. Ohne Auswahl die ganze Melodie. Strg+D | Repite las notas seleccionadas a continuación. Sin selección, repite toda la melodía. Ctrl+D
+Repeats the selected notes up to the end of the pattern. Ctrl+R | Повторяет выделенные ноты до конца паттерна. Ctrl+R | Wiederholt die ausgewählten Noten bis zum Ende des Patterns. Strg+R | Repite las notas seleccionadas hasta el final del patrón. Ctrl+R
+Deletes the selected notes. Del | Удаляет выделенные ноты. Del | Löscht die ausgewählten Noten. Entf | Borra las notas seleccionadas. Supr
+Draw: click adds a note, drag either edge to resize | Карандаш: щелчок ставит ноту, оба края тянутся | Zeichnen: Klick setzt eine Note, beide Ränder lassen sich ziehen | Dibujar: un clic añade una nota, arrastra cualquier borde para cambiarla
+Slice: click a note to cut it, or draw a line through several | Нож: щёлкни по ноте или проведи черту через несколько | Schneiden: Note anklicken oder eine Linie durch mehrere ziehen | Cortar: haz clic en una nota o traza una línea por varias
+Zoom out: more bars on the screen. Ctrl+wheel | Отдалить: больше тактов на экране. Ctrl и колесо | Verkleinern: mehr Takte auf dem Bildschirm. Strg+Rad | Alejar: más compases en pantalla. Ctrl+rueda
+Zoom in: fewer bars, bigger notes. Ctrl+wheel | Приблизить: тактов меньше, ноты крупнее. Ctrl и колесо | Vergrößern: weniger Takte, größere Noten. Strg+Rad | Acercar: menos compases, notas más grandes. Ctrl+rueda
+Shows the whole pattern | Показывает весь паттерн | Zeigt das ganze Pattern | Muestra el patrón entero
+The pattern is now {} bars long | Длина паттерна теперь {} тактов | Das Pattern ist jetzt {} Takte lang | El patrón ahora dura {} compases
+There are no notes here yet | Здесь пока нет нот | Hier sind noch keine Noten | Aquí todavía no hay notas
+Copy some notes first | Сначала скопируй ноты | Zuerst Noten kopieren | Primero copia algunas notas
+No room to repeat. Make the pattern longer first | Повторять некуда. Сначала удлини паттерн | Kein Platz zum Wiederholen. Zuerst das Pattern verlängern | No hay sitio para repetir. Alarga antes el patrón
+Select the notes first: drag with Shift, or use the frame | Сначала выдели ноты: обведи их с Shift или возьми рамку | Zuerst Noten auswählen: mit Shift ziehen oder den Rahmen nehmen | Selecciona antes las notas: arrastra con Shift o usa el marco
+The longest pattern is 64 bars | Самый длинный паттерн: 64 такта | Ein Pattern hat höchstens 64 Takte | Un patrón dura como máximo 64 compases
+Free space: a note placed here makes the pattern longer | Свободное место: нота здесь удлинит паттерн | Freier Platz: eine Note hier verlängert das Pattern | Espacio libre: una nota aquí alarga el patrón
+Drag to make the pattern longer or shorter | Потяни, чтобы удлинить или укоротить паттерн | Ziehen, um das Pattern zu verlängern oder zu kürzen | Arrastra para alargar o acortar el patrón
+Drag to stretch or squeeze the selected notes | Потяни, чтобы растянуть или сжать выделенные ноты | Ziehen, um die ausgewählten Noten zu dehnen oder zu stauchen | Arrastra para estirar o comprimir las notas seleccionadas
+Click adds a note, drag either edge to resize, right click deletes. Shift+drag selects, Ctrl+wheel zooms | Щелчок ставит ноту, оба края тянутся, правая кнопка удаляет. Shift и рамка выделяют, Ctrl и колесо меняют масштаб | Klick setzt eine Note, beide Ränder lassen sich ziehen, Rechtsklick löscht. Shift+Ziehen wählt aus, Strg+Rad zoomt | Clic añade una nota, arrastra cualquier borde, clic derecho borra. Shift+arrastrar selecciona, Ctrl+rueda cambia el zoom
+Adds empty bars or repeats the whole pattern, up to 64 bars | Добавляет пустые такты или повторяет весь паттерн, до 64 тактов | Fügt leere Takte an oder wiederholt das ganze Pattern, bis 64 Takte | Añade compases vacíos o repite todo el patrón, hasta 64 compases
+Add 1 empty bar | Добавить 1 пустой такт | 1 leeren Takt anfügen | Añadir 1 compás vacío
+Add 2 empty bars | Добавить 2 пустых такта | 2 leere Takte anfügen | Añadir 2 compases vacíos
+Add 4 empty bars | Добавить 4 пустых такта | 4 leere Takte anfügen | Añadir 4 compases vacíos
+Add 8 empty bars | Добавить 8 пустых тактов | 8 leere Takte anfügen | Añadir 8 compases vacíos
+Double it with a copy | Удвоить копией | Mit einer Kopie verdoppeln | Duplicarlo con una copia
+Cut the empty end off | Отрезать пустой конец | Leeres Ende abschneiden | Recortar el final vacío
+Bars: {} | Такты: {} | Takte: {} | Compases: {}
+In the track this pattern is still cut short: the next block starts right after it. Move the blocks apart in Arrange | В треке паттерн пока обрывается: сразу за ним стоит следующий блок. Раздвинь блоки во вкладке «Аранжировка» | Im Track bricht das Pattern noch ab: der nächste Block folgt direkt. Schiebe die Blöcke im Arrangement auseinander | En la pista el patrón aún se corta: el siguiente bloque empieza justo después. Separa los bloques en el arreglo
+Works at the playhead: insert or remove bars, split a block, make a unique copy, double the track | Работает у курсора: вставить или убрать такты, разрезать блок, сделать отдельную копию, удвоить трек | Arbeitet am Cursor: Takte einfügen oder entfernen, Block teilen, eigene Kopie, Track verdoppeln | Actúa en el cursor: insertar o quitar compases, dividir un bloque, copia única, duplicar la pista
+Zooms the timeline. Ctrl+wheel does the same | Меняет масштаб линейки. Ctrl и колесо делают то же | Ändert den Zoom der Zeitleiste. Strg+Rad macht dasselbe | Cambia el zoom de la línea de tiempo. Ctrl+rueda hace lo mismo
+Double the whole track | Удвоить весь трек | Ganzen Track verdoppeln | Duplicar toda la pista
+Click places a block, drag its right edge to extend it, Ctrl+drag copies it, right click deletes. Click the ruler to move playback | Щелчок ставит блок, правый край его удлиняет, с Ctrl тянется копия, правая кнопка удаляет. Щелчок по линейке переносит воспроизведение | Klick setzt einen Block, der rechte Rand verlängert ihn, Strg+Ziehen kopiert, Rechtsklick löscht. Klick aufs Lineal versetzt die Wiedergabe | Clic coloca un bloque, el borde derecho lo alarga, Ctrl+arrastrar lo copia, clic derecho borra. Clic en la regla mueve la reproducción
+Shift+arrows | Shift и стрелки | Shift+Pfeile | Shift+flechas
+Octave, note length | Октава, длина ноты | Oktave, Notenlänge | Octava, duración
+Ctrl+wheel | Ctrl и колесо | Strg+Rad | Ctrl+rueda
+Zoom the timeline | Масштаб времени | Zeitachse zoomen | Zoom del tiempo
+// Пьеса
+Low Tide | Отлив | Ebbe | Marea baja
+A sad piano piece with strings | Грустная пьеса для пианино и струнных | Ein trauriges Klavierstück mit Streichern | Una pieza triste para piano y cuerdas
+Second theme | Вторая тема | Zweites Thema | Segundo tema
+Build | Нарастание | Steigerung | Subida
+Climax | Кульминация | Höhepunkt | Clímax
+Outro | Концовка | Schluss | Final
+Right hand | Правая рука | Rechte Hand | Mano derecha
+Left hand | Левая рука | Linke Hand | Mano izquierda
+// Ковбелл, сэмплы, Phonk
+Samples | Сэмплы | Samples | Samples
+Vocal chops, orchestra hits, risers, impacts, vinyl and other effects | Нарезки голоса, удары оркестра, нарастания, взрывы, винил и другие эффекты | Vocal Chops, Orchestra Hits, Riser, Impacts, Vinyl und andere Effekte | Cortes de voz, golpes de orquesta, subidas, impactos, vinilo y otros efectos
+Vocal chop | Нарезка голоса | Vocal Chop | Corte de voz
+Orchestra hit | Удар оркестра | Orchestra Hit | Golpe de orquesta
+Reverse piano | Пианино наоборот | Rückwärts-Klavier | Piano invertido
+Reverse cymbal | Тарелка наоборот | Rückwärts-Becken | Platillo invertido
+Noise riser | Нарастание | Noise Riser | Subida de ruido
+Impact | Взрыв | Impact | Impacto
+Taiko | Тайко | Taiko | Taiko
+Scratch | Скретч | Scratch | Scratch
+Tape stop | Остановка плёнки | Tape Stop | Parada de cinta
+Siren | Сирена | Sirene | Sirena
+Zap | Лазер | Zap | Láser
+Vinyl crackle | Треск винила | Vinylknistern | Crujido de vinilo
+Sea | Прибой | Meer | Mar
+Birds | Птицы | Vögel | Pájaros
+Telephone | Телефон | Telefon | Teléfono
+Applause | Аплодисменты | Applaus | Aplausos
+Melodic cowbell | Мелодичный ковбелл | Melodische Cowbell | Cencerro melódico
+A drum machine cowbell that plays notes, the sound of phonk | Ковбелл драм-машины, который играет по нотам: тот самый звук фонка | Eine Drumcomputer-Cowbell, die Noten spielt: der Phonk-Sound | Cencerro de caja de ritmos que toca notas: el sonido del phonk
+Left is dull, right is ringing | Слева глухо, справа звонко | Links dumpf, rechts klingend | A la izquierda apagado, a la derecha brillante
+Second tone | Второй тон | Zweiter Ton | Segundo tono
+The clashing upper note that makes it a cowbell | Верхняя нота, которая чуть спорит с нижней. Без неё это не ковбелл | Der reibende obere Ton, der die Cowbell ausmacht | La nota superior que choca y lo convierte en cencerro
+Adds dirt and loudness | Добавляет грязи и громкости | Macht schmutziger und lauter | Añade suciedad y volumen
+Drop | Падение | Fall | Caída inicial
+The note starts higher and falls into place | Нота начинается выше и падает на своё место | Der Ton beginnt höher und fällt an seinen Platz | La nota empieza más arriba y cae a su sitio
+How long the bell rings | Сколько звенит ковбелл | Wie lange die Glocke klingt | Cuánto suena el cencerro
+Spreads the sound between left and right | Разводит звук влево и вправо | Verteilt den Klang nach links und rechts | Reparte el sonido entre izquierda y derecha
+Phonk cowbell | Фонк-ковбелл | Phonk-Cowbell | Cencerro phonk
+Dirty cowbell | Грязный ковбелл | Schmutzige Cowbell | Cencerro sucio
+Soft cowbell | Мягкий ковбелл | Weiche Cowbell | Cencerro suave
+Long cowbell | Долгий ковбелл | Lange Cowbell | Cencerro largo
+Falling cowbell | Падающий ковбелл | Fallende Cowbell | Cencerro que cae
+Phonk | Фонк | Phonk | Phonk
+Cowbell melody, hard 808, vocal chops | Мелодия на ковбелле, жёсткий 808, нарезки голоса | Cowbell-Melodie, harte 808, Vocal Chops | Melodía de cencerro, 808 duro, cortes de voz
+Undo | Отменить | Rückgängig | Deshacer
+Redo | Вернуть | Wiederholen | Rehacer
+Undertow | Подводное течение | Sog | Resaca
+A fast piano piece with runs that break off | Быстрая пьеса для пианино, где разбеги обрываются | Ein schnelles Klavierstück mit abreißenden Läufen | Una pieza rápida para piano con carreras que se cortan
+Break | Брейк | Break | Break
+Banners at Dawn | Знамёна на рассвете | Banner im Morgengrauen | Estandartes al amanecer
+Violins 1 | Скрипки 1 | Violinen 1 | Violines 1
+Violins 2 | Скрипки 2 | Violinen 2 | Violines 2
+Violas | Альты | Bratschen | Violas
+Double basses | Контрабасы | Kontrabässe | Contrabajos
+Tremolo | Тремоло | Tremolo | Trémolo
+Bow accents | Удары смычком | Bogenakzente | Acentos de arco
+Draw: click adds a note, hold and drag to select | Карандаш: щелчок ставит ноту, зажми и веди, чтобы выделить | Zeichnen: Klick setzt eine Note, halten und ziehen wählt aus | Dibujar: un clic añade una nota, mantén y arrastra para seleccionar
+Select the notes first: hold the left button and drag a frame around them | Сначала выдели ноты: зажми левую кнопку и обведи их рамкой | Zuerst Noten auswählen: linke Taste halten und einen Rahmen ziehen | Selecciona antes las notas: mantén el botón izquierdo y rodéalas con un marco
+Notes copied: {}. Paste puts them right after, then drag them anywhere | Скопировано нот: {}. «Вставить» поставит их сразу после, потом тащи куда угодно | Noten kopiert: {}. Einfügen setzt sie direkt dahinter, dann frei verschieben | Notas copiadas: {}. Pegar las pone justo después, luego arrástralas
+Click to place a note, then drag its edge to make it longer | Щёлкни, чтобы поставить ноту, потом потяни её за край, чтобы удлинить | Klicken setzt eine Note, am Rand ziehen verlängert sie | Haz clic para poner una nota y arrastra su borde para alargarla
+Click adds a note, hold and drag to select, right click deletes. Ctrl+wheel zooms | Щелчок ставит ноту, зажми и веди, чтобы выделить, правая кнопка удаляет. Ctrl и колесо меняют масштаб | Klick setzt eine Note, halten und ziehen wählt aus, Rechtsklick löscht. Strg+Rad zoomt | Clic añade una nota, mantén y arrastra para seleccionar, clic derecho borra. Ctrl+rueda cambia el zoom
+Click adds a chord, hold and drag to select, right click deletes | Щелчок ставит аккорд, зажми и веди, чтобы выделить, правая кнопка удаляет | Klick setzt einen Akkord, halten und ziehen wählt aus, Rechtsklick löscht | Clic añade un acorde, mantén y arrastra para seleccionar, clic derecho borra
+Paste here | Вставить сюда | Hier einfügen | Pegar aquí
+Select all | Выделить всё | Alles auswählen | Seleccionar todo
+Select the blocks first: hold the left button and drag a frame around them | Сначала выдели блоки: зажми левую кнопку и обведи их рамкой | Zuerst Blöcke auswählen: linke Taste halten und einen Rahmen ziehen | Selecciona antes los bloques: mantén el botón izquierdo y rodéalos con un marco
+Blocks copied: {} | Скопировано блоков: {} | Blöcke kopiert: {} | Bloques copiados: {}
+Copy some blocks first | Сначала скопируй блоки | Kopiere zuerst Blöcke | Copia antes algunos bloques
+Placed at bar {} | Вставлено с такта {} | Eingefügt ab Takt {} | Colocado en el compás {}
+Click places a block, hold and drag to select. The right edge extends, Ctrl+drag copies, right click deletes | Щелчок ставит блок, зажми и веди, чтобы выделить. Правый край удлиняет, с Ctrl тянется копия, правая кнопка удаляет | Klick setzt einen Block, halten und ziehen wählt aus. Der rechte Rand verlängert, Strg+Ziehen kopiert, Rechtsklick löscht | Clic pone un bloque, mantén y arrastra para seleccionar. El borde derecho alarga, Ctrl+arrastrar copia, clic derecho borra
+Hold and drag | Зажать и вести | Halten und ziehen | Mantener y arrastrar
+Select notes or blocks | Выделить ноты или блоки | Noten oder Blöcke auswählen | Seleccionar notas o bloques
+Slide | Слайд | Slide | Slide
+The note before glides into the selected one. Press again for a slow slide, once more to remove it. Alt+G | Предыдущая нота плавно съезжает в выделенную. Ещё раз: медленный слайд, третий раз: убрать. Alt+G | Die Note davor gleitet in die ausgewählte. Noch einmal: langsam, ein drittes Mal: entfernen. Alt+G | La nota anterior se desliza hasta la seleccionada. Otra vez: lento, una tercera: quitar. Alt+G
+Slide: click a note and the one before it glides into it. Click again for a slow slide | Слайд: щёлкни ноту, и предыдущая плавно съедет в неё. Ещё щелчок: медленный слайд | Slide: Klick auf eine Note, und die davor gleitet hinein. Noch ein Klick: langsamer Slide | Slide: haz clic en una nota y la anterior se desliza hasta ella. Otro clic: slide lento
+The slide is removed | Слайд убран | Slide entfernt | Slide quitado
+Drums do not slide. Use a bass or a melody | Ударные не съезжают. Возьми бас или мелодию | Schlagzeug gleitet nicht. Nimm einen Bass oder eine Melodie | La batería no se desliza. Usa un bajo o una melodía
+Nothing to slide from: put another note right before this one | Съезжать не из чего: поставь прямо перед этой нотой ещё одну | Kein Ausgangspunkt: setze direkt davor noch eine Note | No hay desde dónde: pon otra nota justo antes de esta
+Quick slide: the note before glides into this one | Быстрый слайд: предыдущая нота съезжает в эту | Schneller Slide: die Note davor gleitet in diese | Slide rápido: la nota anterior se desliza hasta esta
+Slow slide: the pitch glides over the whole note | Медленный слайд: высота меняется всю длину ноты | Langsamer Slide: die Tonhöhe gleitet über die ganze Note | Slide lento: el tono cambia durante toda la nota
+Slide into the selected note | Слайд в выделенную ноту | Slide in die ausgewählte Note | Slide a la nota seleccionada
+Recent projects | Недавние проекты | Letzte Projekte | Proyectos recientes
+Earlier versions | Прежние версии | Frühere Versionen | Versiones anteriores
+Copies appear every five minutes of work, before each save, and when you leave without saving | Копии появляются каждые пять минут работы, перед сохранением и когда уходишь без сохранения | Kopien entstehen alle fünf Minuten, vor jedem Speichern und beim Verlassen ohne Speichern | Las copias se crean cada cinco minutos, antes de guardar y al salir sin guardar
+No copies yet. The first one appears after five minutes of work | Копий пока нет. Первая появится через пять минут работы | Noch keine Kopien. Die erste entsteht nach fünf Minuten Arbeit | Aún no hay copias. La primera aparece tras cinco minutos de trabajo
+just now | только что | gerade eben | ahora mismo
+{} min ago | {} мин назад | vor {} Min. | hace {} min
+{} h ago | {} ч назад | vor {} Std. | hace {} h
+{} d ago | {} дн. назад | vor {} Tagen | hace {} d
+An earlier version is open. Your files are unchanged until you save | Открыта прежняя версия. Твои файлы не изменятся, пока не сохранишь | Eine frühere Version ist offen. Deine Dateien bleiben unverändert, bis du speicherst | Hay una versión anterior abierta. Tus archivos no cambian hasta que guardes
+Open in the piano roll | Открыть в пианоролле | In der Pianorolle öffnen | Abrir en el piano roll
+Split here | Разрезать здесь | Hier teilen | Dividir aquí
+Click places a block, hold and drag to select. The right edge extends, Ctrl+drag copies, right click opens a menu | Щелчок ставит блок, зажми и веди, чтобы выделить. Правый край удлиняет, с Ctrl тянется копия, правая кнопка открывает меню | Klick setzt einen Block, halten und ziehen wählt aus. Der rechte Rand verlängert, Strg+Ziehen kopiert, Rechtsklick öffnet ein Menü | Clic pone un bloque, mantén y arrastra para seleccionar. El borde derecho alarga, Ctrl+arrastrar copia, clic derecho abre un menú
+Tempo line | Линия темпа | Tempolinie | Línea de tempo
+Slow down the ending | Замедлить концовку | Schluss verlangsamen | Frenar el final
+Tempo line. Click adds a point, double click types the exact tempo, right click removes it | Линия темпа. Щелчок ставит точку, двойной щелчок даёт вписать точный темп, правая кнопка удаляет | Tempolinie. Klick setzt einen Punkt, Doppelklick öffnet die genaue Eingabe, Rechtsklick entfernt ihn | Línea de tempo. Un clic añade un punto, doble clic permite escribir el tempo exacto, clic derecho lo quita
+Click adds a point, drag moves it. Shift turns the grid off, right click removes the point | Щелчок ставит точку, перетаскивание двигает её. Shift отключает сетку, правая кнопка удаляет точку | Klick setzt einen Punkt, Ziehen verschiebt ihn. Umschalt löst vom Raster, Rechtsklick entfernt den Punkt | Un clic añade un punto, arrastrar lo mueve. Mayús quita la cuadrícula, clic derecho borra el punto
+Here the tempo goes from {} to {}. For more, change the main tempo at the top | Здесь темп меняется от {} до {}. Если нужно больше, смени основной темп наверху | Hier geht das Tempo von {} bis {}. Für mehr das Haupttempo oben ändern | Aquí el tempo va de {} a {}. Para más, cambia el tempo principal arriba
+The last two bars now slow down. Move the points on the tempo line to change it | Последние два такта теперь замедляются. Подвинь точки на линии темпа, чтобы изменить это | Die letzten zwei Takte werden jetzt langsamer. Die Punkte auf der Tempolinie ändern das | Los dos últimos compases ahora frenan. Mueve los puntos de la línea de tempo para cambiarlo
+Place some blocks in Arrange first | Сначала поставь блоки на вкладке «Аранжировка» | Zuerst Blöcke im Arrangement setzen | Primero coloca bloques en Arreglo
+Time signature | Размер такта | Taktart | Compás
+Time signature: how many beats are in a bar. 3/4 is a waltz, 6/8 rolls in threes | Размер: сколько счётов в такте. 3/4 это вальс, 6/8 катится тройками | Taktart: wie viele Zählzeiten ein Takt hat. 3/4 ist ein Walzer, 6/8 rollt in Dreiern | Compás: cuántos tiempos tiene. 3/4 es un vals, 6/8 rueda de tres en tres
+Pop, rap, phonk, electronic music | Поп, рэп, фонк, электронная музыка | Pop, Rap, Phonk, elektronische Musik | Pop, rap, phonk, música electrónica
+Waltz: one strong beat, two light ones | Вальс: один сильный удар и два лёгких | Walzer: ein schwerer Schlag, zwei leichte | Vals: un tiempo fuerte y dos ligeros
+Two waves of three: ballads, fast piano | Две волны по три: баллады, быстрое пианино | Zwei Wellen zu drei: Balladen, schnelles Klavier | Dos olas de tres: baladas, piano rápido
+Time signature {}. Bars got shorter, notes that did not fit: {}. Ctrl+Z brings them back | Размер {}. Такты стали короче, не поместилось нот: {}. Ctrl+Z вернёт их | Taktart {}. Die Takte sind kürzer, Noten ohne Platz: {}. Strg+Z holt sie zurück | Compás {}. Los compases son más cortos, notas que no caben: {}. Ctrl+Z las recupera
+Time signature {}. Bars got longer, there is free space at the end of each | Размер {}. Такты стали длиннее, в конце каждого есть свободное место | Taktart {}. Die Takte sind länger, am Ende ist jeweils Platz frei | Compás {}. Los compases son más largos, queda espacio libre al final de cada uno
+Time signature {} | Размер {} | Taktart {} | Compás {}
+Export track to MP3 | Экспорт трека в MP3 | Track als MP3 exportieren | Exportar pista a MP3
+Sound files | Звуковые файлы | Klangdateien | Archivos de sonido
+This Windows has no built-in MP3 support. WAV works | В этой Windows нет встроенной поддержки MP3. WAV работает | Dieses Windows hat keine eingebaute MP3-Unterstützung. WAV funktioniert | Este Windows no incluye soporte de MP3. WAV funciona
+Could not write the MP3 file: {} | Не удалось записать MP3: {} | MP3 konnte nicht geschrieben werden: {} | No se pudo escribir el MP3: {}
+This sound file could not be read. WAV, MP3, M4A and FLAC work | Этот звуковой файл не читается. Подходят WAV, MP3, M4A и FLAC | Diese Klangdatei lässt sich nicht lesen. WAV, MP3, M4A und FLAC gehen | No se pudo leer este sonido. Funcionan WAV, MP3, M4A y FLAC
+The sound is longer than {} minutes, cut it first | Звук длиннее {} минут, сначала обрежь его | Der Klang ist länger als {} Minuten, bitte zuerst kürzen | El sonido dura más de {} minutos, recórtalo primero
+Drag moves the sound, Ctrl+drag copies it. Right click: volume, pitch and speed. Shift turns the grid off | Веди, чтобы передвинуть звук, с Ctrl тянется копия. Правая кнопка: громкость, высота и скорость. Shift отключает сетку | Ziehen verschiebt den Klang, Strg+Ziehen kopiert ihn. Rechtsklick: Lautstärke, Tonhöhe und Tempo. Umschalt schaltet das Raster aus | Arrastra para mover el sonido, con Ctrl se copia. Clic derecho: volumen, tono y velocidad. Mayús desactiva la cuadrícula
+Drag to trim the sound. Nothing is lost: pull the edge back and the sound returns | Веди, чтобы обрезать звук. Ничего не теряется: верни край назад, и звук вернётся | Ziehen kürzt den Klang. Nichts geht verloren: zieh den Rand zurück und der Klang ist wieder da | Arrastra para recortar el sonido. No se pierde nada: devuelve el borde y el sonido vuelve
+Drag to stretch the sound to a new length. The pitch stays the same | Веди, чтобы растянуть или сжать звук. Высота не меняется | Ziehen dehnt oder staucht den Klang. Die Tonhöhe bleibt gleich | Arrastra para estirar o acortar el sonido. El tono no cambia
+Drag to make the sound start smoothly | Веди, чтобы звук начинался плавно | Ziehen lässt den Klang sanft beginnen | Arrastra para que el sonido empiece suave
+Drag to make the sound end smoothly | Веди, чтобы звук кончался плавно | Ziehen lässt den Klang sanft enden | Arrastra para que el sonido termine suave
+File not found | Файл не найден | Datei nicht gefunden | Archivo no encontrado
+Sound, {} | Звук, {} | Klang, {} | Sonido, {}
+This row holds a sound file. Right click shows actions | На этой строке лежит звук из файла. Правая кнопка открывает действия | In dieser Zeile liegt eine Klangdatei. Rechtsklick zeigt Aktionen | Esta fila contiene un archivo de sonido. Clic derecho muestra acciones
+Mute: silences this sound in the song | Без звука: этот звук в треке молчит | Stumm: dieser Klang schweigt im Song | Silenciar: este sonido calla en la canción
+Opens the mixer: volume and effects of this sound | Открывает микшер: громкость и эффекты этого звука | Öffnet den Mixer: Lautstärke und Effekte dieses Klangs | Abre el mezclador: volumen y efectos de este sonido
+Sound placed at bar {} | Звук стоит на такте {} | Klang liegt auf Takt {} | Sonido colocado en el compás {}
+Sound placed at bar {}. Its name says {} BPM, so it follows the tempo of the track | Звук стоит на такте {}. В его имени указано {} BPM, поэтому он подстроился под темп трека | Klang liegt auf Takt {}. Im Namen stehen {} BPM, deshalb folgt er dem Tempo des Tracks | Sonido colocado en el compás {}. Su nombre indica {} BPM, así que sigue el tempo de la pista
+Now click the sound where it should be cut | Теперь щёлкни по звуку там, где его разрезать | Klicke jetzt auf die Stelle, an der der Klang geteilt werden soll | Ahora haz clic donde quieras cortar el sonido
+Volume | Громкость | Lautstärke | Volumen
+Fade in | Плавное начало | Einblenden | Entrada suave
+Fade out | Плавный конец | Ausblenden | Salida suave
+Follow the tempo | Следовать за темпом | Dem Tempo folgen | Seguir el tempo
+Fit to whole bars | Подогнать под целые такты | An ganze Takte anpassen | Ajustar a compases enteros
+Back to the original sound | Вернуть исходный звук | Zurück zum Originalklang | Volver al sonido original
+Volume and speed | Громкость и скорость | Lautstärke und Tempo | Volumen y velocidad
+Split | Разрезать | Teilen | Dividir
+Volume, pitch, speed and smooth edges. Right click on the sound opens the same | Громкость, высота, скорость и плавные края. То же открывает правая кнопка на звуке | Lautstärke, Tonhöhe, Geschwindigkeit und weiche Ränder. Rechtsklick auf den Klang öffnet dasselbe | Volumen, tono, velocidad y bordes suaves. Clic derecho en el sonido abre lo mismo
+Cuts the sound at the playhead. If the playhead is elsewhere, gives you the knife | Режет звук у курсора. Если курсор в другом месте, даёт нож | Teilt den Klang am Abspielkopf. Steht er woanders, bekommst du das Messer | Corta el sonido en el cursor. Si el cursor está en otro sitio, te da el cuchillo
+Repeats the sound right after itself. Ctrl+D | Повторяет звук сразу после него. Ctrl+D | Wiederholt den Klang direkt danach. Strg+D | Repite el sonido justo después. Ctrl+D
+Copies the selected sounds. Ctrl+C | Копирует выделенные звуки. Ctrl+C | Kopiert die ausgewählten Klänge. Strg+C | Copia los sonidos seleccionados. Ctrl+C
+Deletes the selected sounds. Del | Удаляет выделенные звуки. Del | Löscht die ausgewählten Klänge. Entf | Borra los sonidos seleccionados. Supr
+Add sound | Добавить звук | Klang hinzufügen | Añadir sonido
+Puts a sound file into the track at the playhead: a loop, a voice or a whole song. You can also drop a file onto the window | Кладёт звук из файла в трек у курсора: петлю, голос или целую песню. Файл можно и перетащить в окно | Legt eine Klangdatei am Abspielkopf in den Track: Loop, Stimme oder ganzer Song. Du kannst die Datei auch ins Fenster ziehen | Coloca un archivo de sonido en el cursor: un bucle, una voz o una canción entera. También puedes soltarlo en la ventana
+Knife: click a sound or a block to cut it there. K | Нож: щёлкни по звуку или блоку, чтобы разрезать его там. K | Messer: klicke auf einen Klang oder Block, um ihn dort zu teilen. K | Cuchillo: haz clic en un sonido o bloque para cortarlo ahí. K
+Knife: click a sound or a block to cut it there. K or Esc puts the knife away | Нож: щёлкни по звуку или блоку, чтобы разрезать его там. K или Esc убирает нож | Messer: klicke auf einen Klang oder Block, um ihn dort zu teilen. K oder Esc legt es weg | Cuchillo: haz clic en un sonido o bloque para cortarlo ahí. K o Esc lo guarda
+Click here to put this sound into the track | Щёлкни здесь, чтобы поставить этот звук в трек | Klicke hier, um diesen Klang in den Track zu legen | Haz clic aquí para poner este sonido en la pista
+Click puts the sound here. Hold and drag to select, right click opens a menu | Щелчок ставит сюда звук. Зажми и веди, чтобы выделить, правая кнопка открывает меню | Klick setzt den Klang hierher. Halten und ziehen wählt aus, Rechtsklick öffnet ein Menü | Clic pone el sonido aquí. Mantén y arrastra para seleccionar, clic derecho abre un menú
+The sound file is missing. Choose it again on the Sound tab | Файл со звуком пропал. Выбери его заново на вкладке «Звук» | Die Klangdatei fehlt. Wähle sie im Reiter „Klang“ neu aus | Falta el archivo de sonido. Elígelo de nuevo en la pestaña Sonido
+Knife in Arrange | Нож в аранжировке | Messer im Arrangement | Cuchillo en Arreglo
+// Плагины
+Plugins | Плагины | Plugins | Plugins
+Plugin | Плагин | Plugin | Plugin
+VST3 instruments installed on this computer | Инструменты VST3, установленные на этом компьютере | VST3-Instrumente auf diesem Computer | Instrumentos VST3 instalados en este ordenador
+VST3 effect installed on this computer | Эффект VST3, установленный на этом компьютере | VST3-Effekt auf diesem Computer | Efecto VST3 instalado en este ordenador
+Loads this plugin and opens its window | Загружает этот плагин и открывает его окно | Lädt dieses Plugin und öffnet sein Fenster | Carga este plugin y abre su ventana
+Adds this plugin and opens its window | Добавляет этот плагин и открывает его окно | Fügt dieses Plugin hinzu und öffnet sein Fenster | Añade este plugin y abre su ventana
+Checking plugins: {} of {} | Проверяю плагины: {} из {} | Plugins werden geprüft: {} von {} | Comprobando plugins: {} de {}
+No VST3 instruments found | Инструментов VST3 не нашлось | Keine VST3-Instrumente gefunden | No se encontraron instrumentos VST3
+No VST3 effects found | Эффектов VST3 не нашлось | Keine VST3-Effekte gefunden | No se encontraron efectos VST3
+Install a 64-bit VST3 plugin and look again. They usually go to {} | Установи 64-битный плагин VST3 и поищи снова. Обычно они лежат в папке {} | Installiere ein 64-Bit-VST3-Plugin und suche erneut. Meist liegen sie in {} | Instala un plugin VST3 de 64 bits y busca de nuevo. Suelen estar en {}
+Not working | Не работают | Funktionieren nicht | No funcionan
+Look for plugins again | Поискать плагины снова | Plugins erneut suchen | Buscar plugins de nuevo
+Add a plugin folder | Добавить папку с плагинами | Plugin-Ordner hinzufügen | Añadir una carpeta de plugins
+{} has no window of its own, so its controls are listed here | У плагина {} нет своего окна, поэтому его ручки показаны здесь | {} hat kein eigenes Fenster, daher stehen seine Regler hier | {} no tiene ventana propia, así que sus controles aparecen aquí
+Open the plugin window | Открыть окно плагина | Plugin-Fenster öffnen | Abrir la ventana del plugin
+Shows the plugin the way its makers drew it. Its settings are saved with the track | Показывает плагин таким, каким его сделали авторы. Его настройки сохраняются вместе с треком | Zeigt das Plugin so, wie es seine Hersteller gestaltet haben. Seine Einstellungen werden mit dem Track gespeichert | Muestra el plugin tal como lo diseñaron sus autores. Sus ajustes se guardan con la pista
+Search controls | Найти ручку | Regler suchen | Buscar un control
+This plugin has no controls of its own | У этого плагина нет ручек | Dieses Plugin hat keine Regler | Este plugin no tiene controles
+Drag to change, double-click to reset, right-click to automate | Тяни, чтобы изменить. Двойной щелчок сбрасывает, правая кнопка открывает автоматизацию | Ziehen zum Ändern, Doppelklick setzt zurück, Rechtsklick automatisiert | Arrastra para cambiar, doble clic restablece, clic derecho para automatizar
+Open window | Открыть окно | Fenster öffnen | Abrir ventana
+Automate this control | Автоматизировать эту ручку | Diesen Regler automatisieren | Automatizar este control
+Makes the control you moved last move by itself during the track | Ручка, которую ты крутил последней, будет двигаться сама по ходу трека | Der zuletzt bewegte Regler bewegt sich im Track von selbst | El último control que moviste se moverá solo durante la pista
+Move a control in the window to automate it here | Покрути ручку в окне, и здесь её можно будет автоматизировать | Bewege einen Regler im Fenster, um ihn hier zu automatisieren | Mueve un control en la ventana para automatizarlo aquí
+Plugin controls you moved last | Последние ручки плагинов | Zuletzt bewegte Plugin-Regler | Últimos controles de plugins movidos
+Checking the plugin. It will appear in the Plugins list | Проверяю плагин. Он появится в списке «Плагины» | Das Plugin wird geprüft. Es erscheint in der Liste „Plugins“ | Comprobando el plugin. Aparecerá en la lista Plugins
+This is a 32-bit plugin. Taktonia needs the 64-bit version | Это 32-битный плагин. Нужна его 64-битная версия | Das ist ein 32-Bit-Plugin. Taktonia braucht die 64-Bit-Version | Es un plugin de 32 bits. Taktonia necesita la versión de 64 bits
+The plugin file is there, but something it needs is missing. Installing it again usually helps | Файл плагина на месте, но ему чего-то не хватает. Обычно помогает установить его заново | Die Plugin-Datei ist da, aber etwas fehlt ihr. Eine Neuinstallation hilft meist | El archivo del plugin está, pero le falta algo. Volver a instalarlo suele ayudar
+The plugin file is not on this computer | Файла плагина нет на этом компьютере | Die Plugin-Datei ist nicht auf diesem Computer | El archivo del plugin no está en este ordenador
+The plugin does not open | Плагин не открывается | Das Plugin lässt sich nicht öffnen | El plugin no se abre
+The plugin crashed when Taktonia tried it, so it stays off | Плагин упал при проверке, поэтому он отключён | Das Plugin ist bei der Prüfung abgestürzt und bleibt deshalb aus | El plugin falló al probarlo, así que queda desactivado
+The plugin did not answer in time | Плагин не ответил вовремя | Das Plugin hat nicht rechtzeitig geantwortet | El plugin no respondió a tiempo
+Built in | Встроенные | Integriert | Integrados
+Effects that come with Taktonia | Эффекты, которые уже есть в Taktonia | Effekte, die Taktonia mitbringt | Efectos incluidos en Taktonia
+VST3 effects installed on this computer | Эффекты VST3, установленные на этом компьютере | VST3-Effekte auf diesem Computer | Efectos VST3 instalados en este ordenador
+Taktonia closed suddenly while this plugin was open, so it stays off until you turn it on | Taktonia внезапно закрылась, когда этот плагин был открыт. Пока он отключён, включить можно здесь | Taktonia wurde plötzlich beendet, während dieses Plugin offen war. Es bleibt aus, bis du es einschaltest | Taktonia se cerró de golpe con este plugin abierto. Seguirá apagado hasta que lo actives
+Turn on | Включить | Einschalten | Activar
+Start screen | Стартовый экран | Startbildschirm | Pantalla de inicio
+Play the piece | Сыграть пьесу | Stück abspielen | Tocar la pieza
+Undertow for guitar | Подводное течение для гитары | Sog für Gitarre | Resaca para guitarra
+The same runs on a guitar | Те же разбеги на гитаре | Dieselben Läufe auf der Gitarre | Las mismas carreras en guitarra
+A heroic piece for strings alone | Героическая пьеса для одних струнных | Ein heldenhaftes Stück nur für Streicher | Una pieza heroica solo para cuerdas
+No music | Без музыки | Keine Musik | Sin música
+Your track | Твой трек | Dein Track | Tu pista
+Use the open track | Поставить открытый трек | Offenen Track verwenden | Usar la pista abierta
+Choose your own track | Выбрать свой трек | Eigenen Track wählen | Elegir tu propia pista
+Taktonia will open with this next time | С этого Taktonia начнёт в следующий раз | Damit öffnet Taktonia beim nächsten Mal | Taktonia se abrirá con esto la próxima vez
+The start track was not found: {} | Стартовый трек не найден: {} | Der Starttrack wurde nicht gefunden: {} | No se encontró la pista de inicio: {}
+What Taktonia opens with. Your own track opens as a copy, the file stays as it is | С чего открывается Taktonia. Свой трек открывается копией, сам файл не меняется | Womit Taktonia startet. Dein eigener Track öffnet als Kopie, die Datei bleibt unverändert | Con qué se abre Taktonia. Tu propia pista se abre como copia, el archivo no cambia
+Last project | Последний проект | Letztes Projekt | Último proyecto
+Projects | Проекты | Projekte | Proyectos
+All projects | Все проекты | Alle Projekte | Todos los proyectos
+Search projects | Найти проект | Projekte suchen | Buscar proyectos
+By date | По дате | Nach Datum | Por fecha
+By name | По имени | Nach Name | Por nombre
+The newest first | Сначала новые | Neueste zuerst | Primero los más recientes
+In alphabetical order | По алфавиту | In alphabetischer Reihenfolge | En orden alfabético
+Find on disk | Найти на диске | Auf der Festplatte suchen | Buscar en el disco
+Opens a project from any other folder. After that its folder is listed here too | Открывает проект из любой другой папки. После этого её треки тоже видны здесь | Öffnet ein Projekt aus einem anderen Ordner. Danach erscheint dieser Ordner auch hier | Abre un proyecto de cualquier otra carpeta. Después esa carpeta también aparece aquí
+Looking for projects | Ищу проекты | Projekte werden gesucht | Buscando proyectos
+No projects yet. Save a track and it will appear here | Проектов пока нет. Сохрани трек, и он появится здесь | Noch keine Projekte. Speichere einen Track und er erscheint hier | Aún no hay proyectos. Guarda una pista y aparecerá aquí
+Show in folder | Показать в папке | Im Ordner zeigen | Mostrar en la carpeta
+Make a copy | Сделать копию | Kopie erstellen | Hacer una copia
+Start Taktonia with this | Открывать Taktonia с этим треком | Taktonia damit starten | Iniciar Taktonia con esta pista
+Save track | Сохранить трек | Track speichern | Guardar pista
+Another folder | Другая папка | Anderer Ordner | Otra carpeta
+This folder already has a track with this name | В этой папке уже есть трек с таким именем | In diesem Ordner gibt es schon einen Track mit diesem Namen | En esta carpeta ya hay una pista con este nombre
+Bring back what I played | Вернуть сыгранное | Gespieltes zurückholen | Recuperar lo tocado
+Taktonia remembers the last minute you played on the keys, even without recording. Ctrl+Shift+B | Taktonia помнит последнюю минуту твоей игры на клавишах, даже без записи. Ctrl+Shift+B | Taktonia merkt sich die letzte Minute deines Spiels, auch ohne Aufnahme. Strg+Umschalt+B | Taktonia recuerda el último minuto que tocaste, incluso sin grabar. Ctrl+Mayús+B
+Played | Сыграно | Gespielt | Tocado
+What you played is in a new pattern. Notes: {} | Сыгранное лежит в новом паттерне. Нот: {} | Dein Spiel liegt in einem neuen Pattern. Noten: {} | Lo que tocaste está en un patrón nuevo. Notas: {}
+What you played is added to this pattern. Notes: {} | Сыгранное добавлено в этот паттерн. Нот: {} | Dein Spiel ist in diesem Pattern. Noten: {} | Lo que tocaste está en este patrón. Notas: {}
+Play something on the keys first | Сначала сыграй что-нибудь на клавишах | Spiele zuerst etwas auf den Tasten | Primero toca algo en las teclas
+Group | Группа | Gruppe | Grupo
+Group {} | Группа {} | Gruppe {} | Grupo {}
+Group the drums | Собрать ударные | Schlagzeug gruppieren | Agrupar la batería
+Puts all drums behind one fader, so they get louder, quieter and effects together | Все ударные получают один общий фейдер: громкость и эффекты меняются сразу у всех | Legt das ganze Schlagzeug auf einen Regler: Lautstärke und Effekte gelten für alle zusammen | Pone toda la batería en un solo fader: volumen y efectos para todos a la vez
+The group is ready. Its fader and effects work on all its tracks at once | Группа готова. Её фейдер и эффекты действуют сразу на все её дорожки | Die Gruppe ist fertig. Ihr Regler und ihre Effekte wirken auf alle ihre Spuren | El grupo está listo. Su fader y sus efectos actúan sobre todas sus pistas
+New group | Новая группа | Neue Gruppe | Grupo nuevo
+Take out of the group | Убрать из группы | Aus der Gruppe nehmen | Sacar del grupo
+Show its tracks | Показать её дорожки | Spuren zeigen | Mostrar sus pistas
+Hide its tracks | Спрятать её дорожки | Spuren ausblenden | Ocultar sus pistas
+Show the tracks of this group | Показать дорожки этой группы | Zeigt die Spuren dieser Gruppe | Muestra las pistas de este grupo
+Hide the tracks of this group | Спрятать дорожки этой группы | Blendet die Spuren dieser Gruppe aus | Oculta las pistas de este grupo
+Ungroup | Разобрать группу | Gruppe auflösen | Deshacer grupo
+Mute: silences the whole group | Mute: выключает всю группу | Mute: schaltet die ganze Gruppe stumm | Mute: silencia todo el grupo
+Solo: only this group is heard | Solo: слышна только эта группа | Solo: nur diese Gruppe ist zu hören | Solo: solo se oye este grupo
+Copy effects | Копировать эффекты | Effekte kopieren | Copiar efectos
+Paste effects: {} | Вставить эффекты: {} | Effekte einfügen: {} | Pegar efectos: {}
+Copy this effect | Копировать этот эффект | Diesen Effekt kopieren | Copiar este efecto
+Copies all effects of this strip, to paste them on another one | Копирует все эффекты этой полосы, чтобы вставить их на другую | Kopiert alle Effekte dieses Kanals, um sie woanders einzufügen | Copia todos los efectos de esta tira para pegarlos en otra
+Adds the copied effects here: {} | Добавляет сюда скопированные эффекты: {} | Fügt die kopierten Effekte hier ein: {} | Añade aquí los efectos copiados: {}
+Copied: {}. Choose another track and press Paste | Скопировано: {}. Выбери другую дорожку и нажми «Вставить» | Kopiert: {}. Wähle eine andere Spur und drücke „Einfügen“ | Copiado: {}. Elige otra pista y pulsa Pegar
+Effects added: {} | Добавлено эффектов: {} | Effekte hinzugefügt: {} | Efectos añadidos: {}
+Freeze | Заморозить | Einfrieren | Congelar
+Unfreeze | Разморозить | Auftauen | Descongelar
+Frozen: {}. It sounds the same but hardly loads the processor. You can still edit it | Заморожено: {}. Звучит так же, но почти не нагружает процессор. Менять дорожку по-прежнему можно | Eingefroren: {}. Klingt gleich, belastet den Prozessor aber kaum. Bearbeiten geht weiterhin | Congelada: {}. Suena igual, pero apenas carga el procesador. Se puede seguir editando
+Unfrozen: {} | Разморожено: {} | Aufgetaut: {} | Descongelada: {}
+Freeze the tracks | Заморозить дорожки | Spuren einfrieren | Congelar las pistas
+The processor is struggling. Frozen tracks sound the same but hardly load it. You can still edit them | Процессор не успевает. Замороженные дорожки звучат так же, но почти его не нагружают. Менять их по-прежнему можно | Der Prozessor kommt nicht mit. Eingefrorene Spuren klingen gleich, belasten ihn aber kaum. Bearbeiten geht weiterhin | El procesador no da abasto. Las pistas congeladas suenan igual, pero apenas lo cargan. Se pueden seguir editando
+Tracks frozen: {} | Заморожено дорожек: {} | Eingefrorene Spuren: {} | Pistas congeladas: {}
+Tracks that follow the chords: {}. Choose them in the Chords menu on the left | За аккордами следует дорожек: {}. Выбрать их можно в меню «Аккорды» слева | Spuren, die den Akkorden folgen: {}. Auswählen im Menü „Akkorde“ links | Pistas que siguen los acordes: {}. Elígelas en el menú Acordes a la izquierda
+The harmony of the track. Tracks that follow it change their notes to fit each chord, your patterns stay as they are | Гармония трека. Дорожки, которые ей следуют, подстраивают ноты под каждый аккорд, а сами паттерны не меняются | Die Harmonie des Tracks. Spuren, die ihr folgen, passen ihre Noten an jeden Akkord an, deine Patterns bleiben unverändert | La armonía del tema. Las pistas que la siguen adaptan sus notas a cada acorde, tus patrones no cambian
+Progressions for the whole track | Последовательности на весь трек | Akkordfolgen für den ganzen Track | Progresiones para todo el tema
+Follow the chords | Следовать аккордам | Den Akkorden folgen | Seguir los acordes
+Do not follow the chords | Не следовать аккордам | Den Akkorden nicht folgen | No seguir los acordes
+Remove all chords | Убрать все аккорды | Alle Akkorde entfernen | Quitar todos los acordes
+Click a bar and pick a chord, the melody and the bass will follow it | Щёлкни по такту и выбери аккорд, мелодия и бас пойдут за ним | Klick auf einen Takt und wähle einen Akkord, Melodie und Bass folgen ihm | Haz clic en un compás y elige un acorde, la melodía y el bajo lo seguirán
+Click changes the chord, drag moves it, the right edge extends it. Ctrl+drag copies, right click deletes | Щелчок меняет аккорд, перетаскивание двигает, правый край удлиняет. С Ctrl получается копия, правая кнопка удаляет | Klick ändert den Akkord, Ziehen verschiebt ihn, der rechte Rand verlängert. Strg+Ziehen kopiert, Rechtsklick löscht | Clic cambia el acorde, arrastrar lo mueve, el borde derecho lo alarga. Ctrl+arrastrar copia, clic derecho borra
+Click picks a chord for this bar | Щелчок открывает выбор аккорда для этого такта | Klick wählt einen Akkord für diesen Takt | Clic elige un acorde para este compás
+Bar {}: chords that fit the key | Такт {}: аккорды, которые подходят к ладу | Takt {}: Akkorde, die zur Tonart passen | Compás {}: acordes que encajan con la tonalidad
+Any other chord | Любой другой аккорд | Jeder andere Akkord | Cualquier otro acorde
+Progressions from here to the end | Последовательности отсюда и до конца | Akkordfolgen von hier bis zum Ende | Progresiones de aquí al final
+Delete chord | Удалить аккорд | Akkord löschen | Borrar acorde
+Take {} | Дубль {} | Take {} | Toma {}
+Takes | Дубли | Takes | Tomas
+Another take | Ещё дубль | Noch ein Take | Otra toma
+Show takes | Показать дубли | Takes zeigen | Mostrar tomas
+Hide takes | Спрятать дубли | Takes ausblenden | Ocultar tomas
+Use the whole take | Взять дубль целиком | Ganzen Take verwenden | Usar la toma entera
+Delete take | Удалить дубль | Take löschen | Borrar toma
+Takes: {}. Drag over any take to use just that piece | Дублей: {}. Проведи по любому дублю, и в трек пойдёт только этот кусок | Takes: {}. Zieh über einen Take, um nur dieses Stück zu verwenden | Tomas: {}. Arrastra sobre cualquier toma para usar solo ese trozo
+Click uses the whole take, right click shows actions | Щелчок берёт дубль целиком, правая кнопка открывает действия | Klick nimmt den ganzen Take, Rechtsklick zeigt Aktionen | Clic usa la toma entera, clic derecho muestra acciones
+Records one more take in the same place. The earlier ones stay in the list. If the song loops, every round becomes a take | Пишет ещё один дубль в том же месте. Прежние остаются в списке. Если трек идёт по кругу, каждый круг станет дублем | Nimmt einen weiteren Take an derselben Stelle auf. Die früheren bleiben in der Liste. Läuft der Track in Schleife, wird jede Runde ein Take | Graba otra toma en el mismo lugar. Las anteriores siguen en la lista. Si el tema se repite, cada vuelta es una toma
+Drag over a take to use that piece, click to use all of it | Проведи по дублю, чтобы взять этот кусок, щёлкни, чтобы взять его целиком | Zieh über einen Take, um dieses Stück zu verwenden, Klick nimmt ihn ganz | Arrastra sobre una toma para usar ese trozo, haz clic para usarla entera
+Shows every take you recorded, to build the best one from pieces | Показывает все записанные дубли, чтобы собрать лучший из кусков | Zeigt alle aufgenommenen Takes, um aus Stücken den besten zu bauen | Muestra todas las tomas grabadas para armar la mejor con trozos
+Loop the piece | Кусок по кругу | Abschnitt-Schleife | Repetir trozo
+Repeats the piece marked on the ruler. Right click on the ruler removes it | Повторяет кусок, отмеченный на линейке. Правый щелчок по линейке его убирает | Wiederholt den Abschnitt auf dem Lineal. Rechtsklick auf das Lineal entfernt ihn | Repite el trozo marcado en la regla. Clic derecho en la regla lo quita
+Starts the track again when it ends. To repeat only a piece, drag along the ruler | Начинает трек сначала, когда он закончится. Чтобы повторять только кусок, проведи мышью по линейке | Startet den Track am Ende neu. Um nur einen Abschnitt zu wiederholen, zieh über das Lineal | Vuelve a empezar la pista al terminar. Para repetir solo un trozo, arrastra por la regla
+Drag to change where the loop starts or ends | Потяни, чтобы изменить начало или конец повтора | Zieh, um Anfang oder Ende der Schleife zu ändern | Arrastra para cambiar dónde empieza o termina el bucle
+Drag moves the loop, click moves the playhead, right click removes the loop | Протяжка двигает повтор, щелчок ставит курсор, правый щелчок убирает повтор | Ziehen verschiebt die Schleife, Klick setzt den Abspielkopf, Rechtsklick entfernt die Schleife | Arrastrar mueve el bucle, clic mueve el cursor, clic derecho quita el bucle
+Click moves the playhead. Hold and drag to repeat that piece in a loop | Щелчок ставит курсор. Зажми и проведи, чтобы этот кусок играл по кругу | Klick setzt den Abspielkopf. Halten und ziehen wiederholt diesen Abschnitt | Clic mueve el cursor. Mantén y arrastra para repetir ese trozo en bucle
+This piece now plays in a loop. Drag its edges to change it, right click removes it | Этот кусок теперь играет по кругу. Края можно тянуть, правый щелчок убирает повтор | Dieser Abschnitt läuft jetzt in Schleife. Zieh an den Rändern, Rechtsklick entfernt sie | Este trozo ahora se repite. Arrastra los bordes para cambiarlo, clic derecho lo quita
+Drag along the ruler above the track to mark the piece that should repeat | Проведи мышью по линейке над треком, чтобы отметить кусок для повтора | Zieh über das Lineal über dem Track, um den Abschnitt zu markieren | Arrastra por la regla sobre la pista para marcar el trozo que se repite
+Turn the loop off | Выключить повтор | Schleife ausschalten | Desactivar el bucle
+Turn the loop on | Включить повтор | Schleife einschalten | Activar el bucle
+Remove the loop | Убрать повтор | Schleife entfernen | Quitar el bucle
+Loop the selection | Повторять выделенное | Auswahl wiederholen | Repetir la selección
+Loop 4 bars from here | Повторять 4 такта отсюда | 4 Takte ab hier wiederholen | Repetir 4 compases desde aquí
+Drag along the ruler | Провести по линейке | Über das Lineal ziehen | Arrastrar por la regla
+Repeat a piece of the track | Повторять кусок трека | Einen Abschnitt wiederholen | Repetir un trozo de la pista
+Microphone | Микрофон | Mikrofon | Micrófono
+Same as in Windows | Как в Windows | Wie in Windows | El mismo que en Windows
+Check the microphone | Проверить микрофон | Mikrofon testen | Probar el micrófono
+Stop the check | Закончить проверку | Test beenden | Terminar la prueba
+Turns the microphone on for a moment. The bar moves when it hears you, nothing is recorded | Включает микрофон на время. Полоска двигается, когда он тебя слышит, ничего не записывается | Schaltet das Mikrofon kurz ein. Der Balken bewegt sich, wenn es dich hört, nichts wird aufgenommen | Enciende el micrófono un momento. La barra se mueve cuando te oye, no se graba nada
+Count before recording | Отсчёт перед записью | Einzähler vor der Aufnahme | Cuenta antes de grabar
+Clicks before the music starts, so you have time to get ready | Щелчки перед музыкой, чтобы успеть приготовиться | Klicks vor der Musik, damit du dich vorbereiten kannst | Clics antes de la música para que te prepares
+1 bar | 1 такт | 1 Takt | 1 compás
+2 bars | 2 такта | 2 Takte | 2 compases
+Match my voice to the music | Совместить голос с музыкой | Stimme an die Musik anpassen | Ajustar mi voz a la música
+Not measured yet | не измерено | nicht gemessen | sin medir
+{} ms | {} мс | {} ms | {} ms
+Sound takes time to get into the computer, so a recorded voice can lag behind the music. Taktonia clicks eight times, listens with the microphone and removes that delay for good | Звук идёт в компьютер с задержкой, поэтому записанный голос может отставать от музыки. Taktonia щёлкнет восемь раз, послушает микрофоном и уберёт эту задержку навсегда | Ton braucht Zeit bis in den Computer, deshalb kann eine Aufnahme hinter der Musik liegen. Taktonia klickt achtmal, hört mit dem Mikrofon zu und entfernt die Verzögerung dauerhaft | El sonido tarda en llegar al ordenador y la voz grabada puede ir con retraso. Taktonia hace ocho clics, escucha con el micrófono y elimina ese retraso para siempre
+Hold the microphone close to a speaker or to one side of the headphones and keep quiet for five seconds | Поднеси микрофон к колонке или к одному наушнику и помолчи пять секунд | Halte das Mikrofon an einen Lautsprecher oder eine Kopfhörerseite und sei fünf Sekunden still | Acerca el micrófono a un altavoz o a un auricular y guarda silencio cinco segundos
+Listening: {} of {} | Слушаю: {} из {} | Höre zu: {} von {} | Escuchando: {} de {}
+Done. The delay is {} ms, and every new recording will land in time | Готово. Задержка {} мс, теперь каждая новая запись встанет ровно под музыку | Fertig. Die Verzögerung beträgt {} ms, jede neue Aufnahme sitzt jetzt im Takt | Listo. El retraso es de {} ms y cada nueva grabación caerá a tiempo
+Measure | Измерить | Messen | Medir
+Measure again | Измерить ещё раз | Noch einmal messen | Medir otra vez
+The sound card did not answer. Try again | Звуковая карта не ответила. Попробуй ещё раз | Die Soundkarte hat nicht geantwortet. Versuch es noch einmal | La tarjeta de sonido no respondió. Inténtalo de nuevo
+The microphone did not hear the clicks. Turn the sound up, move the microphone closer and try again | Микрофон не услышал щелчков. Сделай звук громче, поднеси микрофон ближе и попробуй ещё раз | Das Mikrofon hat die Klicks nicht gehört. Mach lauter, geh näher heran und versuch es noch einmal | El micrófono no oyó los clics. Sube el volumen, acerca el micrófono e inténtalo de nuevo
+The microphone was disconnected. What it heard before that is kept | Микрофон отключился. Всё, что он успел услышать, сохранено | Das Mikrofon wurde getrennt. Alles bis dahin ist gespeichert | El micrófono se desconectó. Lo que oyó antes se ha guardado
+Recording cancelled | Запись отменена | Aufnahme abgebrochen | Grabación cancelada
+Microphone, count before recording and matching the voice to the music | Микрофон, отсчёт перед записью и совмещение голоса с музыкой | Mikrofon, Einzähler und Anpassung der Stimme an die Musik | Micrófono, cuenta antes de grabar y ajuste de la voz a la música
+Hum a melody | Напеть мелодию | Melodie summen | Tararear una melodía
+Finish humming | Закончить | Fertig | Terminar
+Hum or whistle to the clicks, and Taktonia writes the notes for the selected instrument | Напой или насвисти под щелчки, и Taktonia запишет ноты для выбранного инструмента | Summ oder pfeif zu den Klicks, und Taktonia schreibt die Noten für das gewählte Instrument | Tararea o silba con los clics y Taktonia escribe las notas para el instrumento elegido
+No melody heard. Hum louder or closer to the microphone, one note at a time | Мелодии не слышно. Пой громче или ближе к микрофону, по одной ноте | Keine Melodie gehört. Summ lauter oder näher am Mikrofon, immer nur einen Ton | No se oyó ninguna melodía. Tararea más fuerte o más cerca, una nota cada vez
+Hummed | Напето | Gesummt | Tarareo
+Done, notes: {}. Press Space to listen | Готово, нот: {}. Нажми пробел, чтобы послушать | Fertig, Noten: {}. Leertaste zum Anhören | Listo, notas: {}. Pulsa espacio para escuchar
+Done, notes: {}. They are in a new pattern. Press Space to listen | Готово, нот: {}. Они в новом паттерне. Нажми пробел, чтобы послушать | Fertig, Noten: {}. Sie sind in einem neuen Pattern. Leertaste zum Anhören | Listo, notas: {}. Están en un patrón nuevo. Pulsa espacio para escuchar
+{}, notes | {}, ноты | {}, Noten | {}, notas
+Turn into notes | Превратить в ноты | In Noten umwandeln | Convertir en notas
+No melody heard in this sound. It works with one voice or one instrument without chords | В этом звуке мелодии не слышно. Нужен один голос или один инструмент без аккордов | In diesem Klang ist keine Melodie zu hören. Es braucht eine Stimme oder ein Instrument ohne Akkorde | No se oye ninguna melodía en este sonido. Funciona con una voz o un instrumento sin acordes
+Done, notes: {}. The piano plays them in the same place of the track | Готово, нот: {}. Их играет рояль на том же месте трека | Fertig, Noten: {}. Der Flügel spielt sie an derselben Stelle | Listo, notas: {}. El piano las toca en el mismo lugar de la pista
+Piano roll tab: click the grid, or press Hum a melody and sing it | Вкладка «Пианоролл»: щёлкай по сетке или нажми «Напеть мелодию» и спой её | Tab „Piano Roll“: klick ins Raster oder drück „Melodie summen“ und sing sie | Pestaña Piano roll: haz clic en la rejilla o pulsa «Tararear una melodía» y cántala
+Piano roll, F7: click the grid, or press Hum a melody and sing it | Пианоролл, F7: щёлкай по сетке или нажми «Напеть мелодию» и спой её | Piano Roll, F7: klick ins Raster oder drück „Melodie summen“ und sing sie | Piano roll, F7: haz clic en la rejilla o pulsa «Tararear una melodía» y cántala
