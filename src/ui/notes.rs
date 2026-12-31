@@ -16,6 +16,9 @@ const SPARE: u32 = 4;
 
 const GRIDS: [(&str, u32); 6] = [("1/4", 96), ("1/8", 48), ("1/16", 24), ("1/32", 12), ("1/8 triplet", 32), ("1/16 triplet", 16)];
 
+/// Что поставил мазок: место, главная нота и все ноты, которые он добавил сам.
+type Smear = std::collections::BTreeMap<u32, (u8, Vec<u8>)>;
+
 #[derive(Default)]
 enum Drag {
     #[default]
@@ -31,14 +34,16 @@ enum Drag {
     Cut(Pos2),
     /// Конец паттерна на линейке, внутри новое число тактов.
     End(u32),
-    /// Нажали на пустое место. Щелчок поставит ноту, а протяжка начнёт рамку.
+    /// Нажали на пустое место. Щелчок поставит ноту, а протяжка нарисует ноты подряд или начнёт рамку.
     /// Внутри точка от начала поля и надо ли сохранить прежнее выделение.
     Wait(Vec2, bool),
     /// Рамка выделения, внутри то же самое.
     Frame(Vec2, bool),
     Vel,
-    /// Кисть ставит ноты, пока ведут мышью.
-    Paint,
+    /// Ноты ложатся следом за мышью. Внутри прошлая точка (время и строка) и что уже поставил этот мазок.
+    Paint { last: Option<(f32, f32)>, put: Smear },
+    /// Правую кнопку нажали на пустом месте: щелчок откроет меню, а протяжка начнёт рамку.
+    Lasso(Vec2, bool),
     Mute(bool),
     Keys(u32, u8),
     Erase,
@@ -87,7 +92,7 @@ pub enum Hand {
 }
 
 pub const HANDS: [(Hand, Icon, &str); 7] = [
-    (Hand::Draw, Icon::Pencil, "Draw: click adds a note, hold and drag to select"),
+    (Hand::Draw, Icon::Pencil, "Draw: click adds a note, hold and drag to paint many"),
     (Hand::Paint, Icon::Brush, "Paint: drag to fill the grid with notes"),
     (Hand::Select, Icon::Frame, "Select: drag a frame around notes"),
     (Hand::Slice, Icon::Knife, "Slice: click a note to cut it, or draw a line through several"),
@@ -818,7 +823,7 @@ impl App {
                 if self.playing() { self.play_from(t) } else { self.send(Cmd::Seek(t)) }
             } else if field.contains(m) && hand == Hand::Paint {
                 self.roll.selected.clear();
-                self.roll.drag = Drag::Paint;
+                self.roll.drag = Drag::Paint { last: None, put: Default::default() };
             } else if field.contains(m) && hand == Hand::Erase {
                 self.roll.drag = Drag::Erase;
             } else if field.contains(m) && hand == Hand::Mute {
@@ -843,21 +848,52 @@ impl App {
             // Правая кнопка стирает ноту, а на выделенной группе и на пустом месте открывает меню.
             let on_group = hit(&notes).is_some_and(|i| self.roll.framed && self.roll.selected.contains(&i));
             self.roll.ask = on_group || hit(&notes).is_none();
-            if !on_group {
-                self.roll.drag = Drag::Erase;
-            }
+            self.roll.drag = match hit(&notes) {
+                None => Drag::Lasso(m - rect.min, mods.shift || mods.command),
+                Some(_) if !on_group => Drag::Erase,
+                Some(_) => Drag::None,
+            };
         }
         if hot && r.secondary_clicked() && self.roll.ask {
             self.roll.menu = Some((m, (tick as u32 / g * g).min(longest - 1)));
         }
-        if let Drag::Wait(from, keep) = self.roll.drag {
+        // Левая кнопка рисует, правая выделяет. С Shift, Ctrl и рамкой в руке выделяет и левая.
+        let mut from_here = None;
+        if let Drag::Wait(from, keep) | Drag::Lasso(from, keep) = self.roll.drag {
             if (m - (rect.min + from)).length() > 5.0 {
-                self.roll.drag = Drag::Frame(from, keep);
+                if matches!(self.roll.drag, Drag::Wait(_, false)) && hand == Hand::Draw {
+                    self.roll.selected.clear();
+                    self.roll.framed = false;
+                    self.roll.drag = Drag::Paint { last: None, put: Default::default() };
+                    from_here = Some(rect.min + from);
+                } else {
+                    self.roll.ask = false;
+                    self.roll.drag = Drag::Frame(from, keep);
+                }
             }
         }
         let mut sound = None;
+        if let Drag::Paint { last, put } = &mut self.roll.drag {
+            let (mut last, mut put) = (last.take(), std::mem::take(put));
+            for q in from_here.into_iter().chain([m]) {
+                if !field.contains(q) {
+                    last = None;
+                    continue;
+                }
+                let now = (((q.x - gx) / ppt).max(0.0), (q.y - gy) / rh);
+                let was = last.replace(now);
+                let (a, b) = (was.unwrap_or(now).0 as u32 / g, now.0 as u32 / g);
+                // Быстрая мышь перескакивает клетки: проходим весь её путь.
+                let n = a.abs_diff(b);
+                for i in n.min(was.is_some() as u32)..=n {
+                    let t = (if b >= a { a + i } else { a - i }) * g;
+                    let row = if n == 0 { now.1 } else { lerp(was.unwrap_or(now).1..=now.1, i as f32 / n as f32) };
+                    sound = self.brush(id, &mut put, t, HIGH as i32 - row.floor() as i32).or(sound);
+                }
+            }
+            self.roll.drag = Drag::Paint { last, put };
+        }
         let snap = |t: f32| (t / g as f32).round() as i64 * g as i64;
-        let proj_snap: Vec<u8> = (0..128u8).map(|k| self.p.snap_key(k)).collect();
         match &mut self.roll.drag {
             Drag::Move { tick: t0, key: k0, orig, last, .. } => {
                 let dt = snap(tick - *t0);
@@ -923,17 +959,6 @@ impl App {
                 }
             }
             Drag::End(bars) => *bars = ((tick / bar as f32).round() as u32).clamp(1, MAX_BARS),
-            Drag::Paint => {
-                let t = tick as u32 / g * g;
-                if t < longest && (LOW as i32..=HIGH as i32).contains(&key) && field.contains(m) {
-                    let k = if in_scale { proj_snap[key as usize] } else { key as u8 };
-                    let v = self.p.parts[self.part].notes.entry(id).or_default();
-                    if !v.iter().any(|n| n.key == k && n.t <= t && n.t + n.len > t) {
-                        v.push(Note { t, len: g.min(longest - t), key: k, vel: 0.8, ..Note::default() });
-                        sound = Some(k);
-                    }
-                }
-            }
             Drag::Mute(on_) => {
                 if let Some(v) = self.p.parts[self.part].notes.get_mut(&id) {
                     if let Some(i) = hit(v) {
@@ -1013,7 +1038,7 @@ impl App {
                 }
                 Drag::Move { orig, copy, .. } => self.settle(id, &orig, copy, false),
                 Drag::Size { orig, .. } | Drag::Trim { orig, .. } | Drag::Stretch { orig, .. } => self.settle(id, &orig, false, true),
-                Drag::Paint => {
+                Drag::Paint { .. } => {
                     let need = self.p.parts[self.part].notes.get(&id).into_iter().flatten().map(|n| n.t + 1).max();
                     self.grow(need.unwrap_or(0));
                 }
@@ -1021,7 +1046,7 @@ impl App {
             }
         }
         // Тянут за край окна: поле едет следом.
-        if matches!(self.roll.drag, Drag::Move { .. } | Drag::Size { .. } | Drag::Trim { .. } | Drag::Stretch { .. } | Drag::Frame(..) | Drag::End(_) | Drag::Paint) {
+        if matches!(self.roll.drag, Drag::Move { .. } | Drag::Size { .. } | Drag::Trim { .. } | Drag::Stretch { .. } | Drag::Frame(..) | Drag::End(_) | Drag::Paint { .. }) {
             let push = if m.x > field.right() - 14.0 { 9.0 } else if m.x < field.left() + 6.0 && self.roll.off > 0.0 { -9.0 } else { 0.0 };
             if push != 0.0 && ptr.delta().x * push >= 0.0 {
                 self.roll.scroll = Some(self.roll.off + push);
@@ -1251,8 +1276,8 @@ impl App {
             _ if hand != Hand::Draw => HANDS.iter().find(|x| x.0 == hand).map_or("", |x| x.2),
             _ if on_stop => "Drag to make the pattern longer or shorter",
             _ if on_brace => "Drag to stretch or squeeze the selected notes",
-            1 => "Click adds a note, hold and drag to select, right click deletes. Ctrl+wheel zooms",
-            _ => "Click adds a chord, hold and drag to select, right click deletes",
+            1 => "Left button: click adds a note, drag paints many. Right button: drag selects, click deletes",
+            _ => "Left button: click adds a chord, drag paints many. Right button: drag selects, click deletes",
         };
         hint(&r, tip);
         if let Some(b) = strip {
@@ -1352,6 +1377,35 @@ impl App {
         if !self.playing() {
             self.preview(self.sel, notes[i].key, notes[i].vel);
         }
+    }
+
+    /// Один шаг рисования. В столбце остаётся одна нота мазка: повели выше или ниже, и она едет следом.
+    fn brush(&mut self, id: u32, put: &mut Smear, t: u32, key: i32) -> Option<u8> {
+        let (g, longest) = (self.roll.grid, self.longest());
+        if t >= longest || !(LOW as i32..=HIGH as i32).contains(&key) {
+            return None;
+        }
+        let root = if self.roll.in_scale { self.p.snap_key(key as u8) } else { key as u8 };
+        if put.get(&t).is_some_and(|(k, _)| *k == root) {
+            return None;
+        }
+        let new = if self.roll.stamp > 1 { styles::chord_from(&self.p, root, self.roll.stamp) } else { vec![root] };
+        let (old, len) = (put.remove(&t).map_or_else(Vec::new, |(_, keys)| keys), g.min(longest - t));
+        let v = self.p.parts[self.part].notes.entry(id).or_default();
+        v.retain(|n| !(n.t == t && n.len == len && old.contains(&n.key)));
+        let mut mine = Vec::new();
+        for key in new {
+            // Чужие ноты мазок не трогает и поверх них не пишет.
+            if !v.iter().any(|n| n.key == key && n.t <= t && n.t + n.len > t) {
+                v.push(Note { t, len, key, vel: 0.8, ..Note::default() });
+                mine.push(key);
+            }
+        }
+        if mine.is_empty() {
+            return None;
+        }
+        put.insert(t, (root, mine));
+        Some(root)
     }
 
     /// Щелчок по пустому месту: новая нота или аккорд.

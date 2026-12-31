@@ -1006,12 +1006,12 @@ Violas | Альты | Bratschen | Violas
 Double basses | Контрабасы | Kontrabässe | Contrabajos
 Tremolo | Тремоло | Tremolo | Trémolo
 Bow accents | Удары смычком | Bogenakzente | Acentos de arco
-Draw: click adds a note, hold and drag to select | Карандаш: щелчок ставит ноту, зажми и веди, чтобы выделить | Zeichnen: Klick setzt eine Note, halten und ziehen wählt aus | Dibujar: un clic añade una nota, mantén y arrastra para seleccionar
+Draw: click adds a note, hold and drag to paint many | Карандаш: щелчок ставит ноту, зажми и веди, чтобы рисовать подряд | Zeichnen: Klick setzt eine Note, halten und ziehen malt viele | Dibujar: un clic añade una nota, mantén y arrastra para pintar varias
 Select the notes first: hold the left button and drag a frame around them | Сначала выдели ноты: зажми левую кнопку и обведи их рамкой | Zuerst Noten auswählen: linke Taste halten und einen Rahmen ziehen | Selecciona antes las notas: mantén el botón izquierdo y rodéalas con un marco
 Notes copied: {}. Paste puts them right after, then drag them anywhere | Скопировано нот: {}. «Вставить» поставит их сразу после, потом тащи куда угодно | Noten kopiert: {}. Einfügen setzt sie direkt dahinter, dann frei verschieben | Notas copiadas: {}. Pegar las pone justo después, luego arrástralas
 Click to place a note, then drag its edge to make it longer | Щёлкни, чтобы поставить ноту, потом потяни её за край, чтобы удлинить | Klicken setzt eine Note, am Rand ziehen verlängert sie | Haz clic para poner una nota y arrastra su borde para alargarla
-Click adds a note, hold and drag to select, right click deletes. Ctrl+wheel zooms | Щелчок ставит ноту, зажми и веди, чтобы выделить, правая кнопка удаляет. Ctrl и колесо меняют масштаб | Klick setzt eine Note, halten und ziehen wählt aus, Rechtsklick löscht. Strg+Rad zoomt | Clic añade una nota, mantén y arrastra para seleccionar, clic derecho borra. Ctrl+rueda cambia el zoom
-Click adds a chord, hold and drag to select, right click deletes | Щелчок ставит аккорд, зажми и веди, чтобы выделить, правая кнопка удаляет | Klick setzt einen Akkord, halten und ziehen wählt aus, Rechtsklick löscht | Clic añade un acorde, mantén y arrastra para seleccionar, clic derecho borra
+Left button: click adds a note, drag paints many. Right button: drag selects, click deletes | Левая кнопка: щелчок ставит ноту, протяжка рисует подряд. Правая: протяжка выделяет, щелчок удаляет | Linke Taste: Klick setzt eine Note, Ziehen malt viele. Rechte Taste: Ziehen wählt aus, Klick löscht | Botón izquierdo: clic añade una nota, arrastrar pinta varias. Derecho: arrastrar selecciona, clic borra
+Left button: click adds a chord, drag paints many. Right button: drag selects, click deletes | Левая кнопка: щелчок ставит аккорд, протяжка рисует подряд. Правая: протяжка выделяет, щелчок удаляет | Linke Taste: Klick setzt einen Akkord, Ziehen malt viele. Rechte Taste: Ziehen wählt aus, Klick löscht | Botón izquierdo: clic añade un acorde, arrastrar pinta varios. Derecho: arrastrar selecciona, clic borra
 Paste here | Вставить сюда | Hier einfügen | Pegar aquí
 Select all | Выделить всё | Alles auswählen | Seleccionar todo
 Select the blocks first: hold the left button and drag a frame around them | Сначала выдели блоки: зажми левую кнопку и обведи их рамкой | Zuerst Blöcke auswählen: linke Taste halten und einen Rahmen ziehen | Selecciona antes los bloques: mantén el botón izquierdo y rodéalos con un marco
@@ -1019,8 +1019,10 @@ Blocks copied: {} | Скопировано блоков: {} | Blöcke kopiert: {
 Copy some blocks first | Сначала скопируй блоки | Kopiere zuerst Blöcke | Copia antes algunos bloques
 Placed at bar {} | Вставлено с такта {} | Eingefügt ab Takt {} | Colocado en el compás {}
 Click places a block, hold and drag to select. The right edge extends, Ctrl+drag copies, right click deletes | Щелчок ставит блок, зажми и веди, чтобы выделить. Правый край удлиняет, с Ctrl тянется копия, правая кнопка удаляет | Klick setzt einen Block, halten und ziehen wählt aus. Der rechte Rand verlängert, Strg+Ziehen kopiert, Rechtsklick löscht | Clic pone un bloque, mantén y arrastra para seleccionar. El borde derecho alarga, Ctrl+arrastrar copia, clic derecho borra
-Hold and drag | Зажать и вести | Halten und ziehen | Mantener y arrastrar
-Select notes or blocks | Выделить ноты или блоки | Noten oder Blöcke auswählen | Seleccionar notas o bloques
+Left drag | Левой и вести | Links ziehen | Arrastrar izq.
+Paint notes | Рисовать ноты подряд | Noten malen | Pintar notas
+Right drag | Правой и вести | Rechts ziehen | Arrastrar der.
+Select notes | Выделить ноты | Noten auswählen | Seleccionar notas
 Slide | Слайд | Slide | Slide
 The note before glides into the selected one. Press again for a slow slide, once more to remove it. Alt+G | Предыдущая нота плавно съезжает в выделенную. Ещё раз: медленный слайд, третий раз: убрать. Alt+G | Die Note davor gleitet in die ausgewählte. Noch einmal: langsam, ein drittes Mal: entfernen. Alt+G | La nota anterior se desliza hasta la seleccionada. Otra vez: lento, una tercera: quitar. Alt+G
 Slide: click a note and the one before it glides into it. Click again for a slow slide | Слайд: щёлкни ноту, и предыдущая плавно съедет в неё. Ещё щелчок: медленный слайд | Slide: Klick auf eine Note, und die davor gleitet hinein. Noch ein Klick: langsamer Slide | Slide: haz clic en una nota y la anterior se desliza hasta ella. Otro clic: slide lento

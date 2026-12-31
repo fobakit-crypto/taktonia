@@ -1462,6 +1462,8 @@ impl App {
         let th = self.th();
         let key = format!("{} {}", tr(NOTE_NAMES[self.p.root as usize]), tr(SCALES[self.p.scale].0));
         let kw = ui.painter().layout_no_wrap(key.clone(), font(15.0), th.text).size().x.clamp(70.0, 170.0);
+        // В самом узком окне название лада уступает место темпу и значкам справа.
+        let kw = kw.min((ui.available_width() - 490.0).max(38.0));
         let (r, _) = ui.allocate_exact_size(vec2(150.0 + kw + 24.0, 44.0), Sense::hover());
         let p = ui.painter().clone();
         p.rect(r, 5, th.well, Stroke::new(1.0, th.line), StrokeKind::Inside);

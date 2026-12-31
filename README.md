@@ -4,12 +4,12 @@ A free music studio for Windows. Real instruments, synthesizers, drums and effec
 
 [Download for Windows](../../releases/latest) · [На русском](README.ru.md)
 
-![A track in the Arrange tab](docs/arrange.png)
+![A phonk track being built: drums, bass, chords, melody](docs/demo.gif)
 
 ## What it does
 
 - **Beat.** Click cells to make a rhythm. 20 kinds of drums in three kits.
-- **Piano roll.** Draw notes, or sing a melody into the microphone and get notes back. Lock to key keeps everything in tune.
+- **Piano roll.** Hold the left button to paint a run of notes, use the right one to select. Or sing a melody into the microphone and get notes back. Lock to key keeps everything in tune.
 - **Arrange.** Build a track from patterns. Drag along the ruler to repeat one piece while you work on it.
 - **Voice.** Record with a count-in, keep several takes and use the best parts of each. Pitch correction is included.
 - **Mixer.** 12 effects, groups, automation and automatic mixing.
@@ -25,7 +25,9 @@ The interface is in English, Russian, German and Spanish.
 | --- | --- |
 | ![Piano roll](docs/piano-roll.png) | ![Mixer](docs/mixer.png) |
 
-![Advanced mode](docs/advanced.png)
+| Arrange | Advanced mode |
+| --- | --- |
+| ![Arrange](docs/arrange.png) | ![Advanced mode](docs/advanced.png) |
 
 ## Install
 
